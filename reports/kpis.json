@@ -1,0 +1,21 @@
+{
+  "total_tickets": 1200,
+  "resolved_or_closed_tickets": 789,
+  "open_pending_in_progress_tickets": 411,
+  "resolution_rate_percent": 65.75,
+  "average_resolution_hours": 10.84,
+  "median_resolution_hours": 9.4,
+  "within_24h_percent_of_resolved_with_duration": 93.91,
+  "average_satisfaction": 2.97,
+  "assumption": "Illustrative 24-hour target; not an HCL service-level commitment.",
+  "priority_sla_targets_hours": {
+    "Critical": 4,
+    "High": 8,
+    "Medium": 24,
+    "Low": 48
+  },
+  "priority_sla_met_tickets": 574,
+  "priority_sla_breached_tickets": 214,
+  "priority_sla_attainment_percent": 72.84,
+  "sla_assumption": "Critical 4h, High 8h, Medium 24h, Low 48h; illustrative academic thresholds, not HCL policy."
+}

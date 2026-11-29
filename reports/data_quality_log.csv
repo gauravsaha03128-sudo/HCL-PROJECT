@@ -1,0 +1,10 @@
+issue,rule_applied,rows_affected
+Duplicate ticket IDs,Keep the first row for each ticket_id,3
+Missing/invalid created_at,Parse dates; replace invalid values with median valid created_at,1
+Missing region,Replace blank region with Unknown,1
+Inconsistent category labels,Normalize case and map 'soft ware' to 'Software',1
+Inconsistent priority labels,Map urgent to Critical and standardize capitalization,1
+Inconsistent status labels,Standardize status capitalization,180
+Missing assigned agent,Replace blank agent with Unassigned,1
+Negative resolution duration,Convert negative durations to missing; do not invent a duration,1
+Satisfaction outside 1-5,Set out-of-range scores to missing,1

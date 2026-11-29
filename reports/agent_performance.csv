@@ -1,0 +1,22 @@
+assigned_agent,assigned_tickets,completed_tickets,completion_rate_percent
+Agent 01,64,39,60.94
+Agent 02,62,44,70.97
+Agent 03,77,53,68.83
+Agent 04,62,38,61.29
+Agent 05,70,46,65.71
+Agent 06,52,32,61.54
+Agent 07,67,36,53.73
+Agent 08,63,37,58.73
+Agent 09,60,38,63.33
+Agent 10,54,35,64.81
+Agent 11,51,35,68.63
+Agent 12,53,35,66.04
+Agent 13,62,44,70.97
+Agent 14,60,49,81.67
+Agent 15,47,28,59.57
+Agent 16,59,39,66.1
+Agent 17,54,40,74.07
+Agent 18,61,39,63.93
+Agent 19,66,43,65.15
+Agent 20,55,38,69.09
+Unassigned,1,1,100.0

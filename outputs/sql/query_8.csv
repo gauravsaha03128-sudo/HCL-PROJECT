@@ -1,0 +1,5 @@
+priority_name,completed_tickets_with_duration,sla_met,sla_breached
+Critical,83,28,55
+High,218,85,133
+Medium,345,320,25
+Low,142,141,1

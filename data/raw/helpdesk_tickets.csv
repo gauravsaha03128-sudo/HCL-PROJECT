@@ -1,0 +1,1204 @@
+ticket_id,created_at,resolved_at,region,category,priority,status,assigned_agent,customer_type,resolution_hours,satisfaction_score
+TKT-00001,2025-02-02 18:39:00,2025-02-02 21:39:00,East,Email,High,Resolved,Agent 15,Contractor,3.0,3
+TKT-00002,2025-02-16 20:27:00,2025-02-17 03:57:00,East,Software,Critical,Closed,Agent 17,Employee,7.5,3
+TKT-00003,2025-11-21 01:51:00,2025-11-21 23:33:00,Central,Access,High,Resolved,Agent 14,Contractor,21.7,4
+TKT-00004,2025-03-13 08:28:00,,Central,Hardware,Low,In Progress,Agent 15,Student,,
+TKT-00005,2025-12-20 09:19:00,2025-12-20 14:07:00,East,Software,Medium,Resolved,Agent 03,Faculty,4.8,4
+TKT-00006,2025-12-10 10:09:00,,Central,Access,Medium,Open,Agent 09,Contractor,,
+TKT-00007,2025-11-04 09:53:00,2025-11-04 20:05:00,South,Access,Low,Resolved,Agent 16,Faculty,10.2,3
+TKT-00008,2025-09-15 06:46:00,2025-09-15 11:28:00,South,Network,Medium,Resolved,Agent 03,Contractor,4.7,3
+TKT-00009,2025-01-29 18:34:00,2025-01-30 01:58:00,West,Network,Medium,Resolved,Agent 20,Employee,7.4,2
+TKT-00010,2025-05-30 23:51:00,2025-05-31 15:33:00,Central,Software,Low,Resolved,Agent 06,Faculty,15.7,4
+TKT-00011,2025-12-30 15:24:00,2025-12-30 22:36:00,East,Email,Low,Resolved,Agent 14,Student,7.2,4
+TKT-00012,2025-02-28 21:30:00,2025-03-01 04:24:00,North,Hardware,High,Resolved,Agent 08,Faculty,6.9,2
+TKT-00013,2025-12-17 02:20:00,,,Other,High,In Progress,Agent 10,Student,,
+TKT-00014,2025-10-06 23:15:00,2025-10-07 03:33:00,West,Access,Medium,Resolved,Agent 03,Student,4.3,4
+TKT-00015,2025-03-15 17:18:00,,North,Network,Low,Open,Agent 16,Student,,
+TKT-00016,2025-09-20 15:25:00,2025-09-21 02:31:00,West,Network,Medium,Closed,Agent 02,Employee,11.1,3
+TKT-00017,2025-03-10 07:39:00,2025-03-10 12:03:00,North,Hardware,Medium,Resolved,Agent 09,Student,4.4,4
+TKT-00018,2025-08-04 07:01:00,,North,Other,Medium,In Progress,Agent 02,Student,,
+TKT-00019,2025-06-27 16:29:00,2025-06-27 21:23:00,Central,soft ware,Medium,Resolved,Agent 06,Contractor,4.9,3
+TKT-00020,2025-04-14 00:21:00,2025-04-14 02:15:00,Central,Email,Low,Closed,Agent 03,Student,1.9,2
+TKT-00021,2025-08-29 17:43:00,,Central,Access,Low,Open,Agent 05,Employee,,
+TKT-00022,2025-01-14 03:33:00,,Central,Software,High,Open,Agent 07,Employee,,
+TKT-00023,2025-12-14 15:17:00,,North,Network,Medium,Pending,Agent 04,Faculty,,
+TKT-00024,2025-01-17 07:26:00,,Central,Other,High,In Progress,Agent 18,Employee,,
+TKT-00025,2025-11-23 02:31:00,,East,Software,High,In Progress,Agent 08,Contractor,,
+TKT-00026,2025-02-04 17:44:00,2025-02-05 09:26:00,North,Software,Critical,Resolved,Agent 03,Faculty,15.7,1
+TKT-00027,2025-05-15 14:43:00,,Central,Software,Medium,In Progress,Agent 07,Contractor,,
+TKT-00028,2025-07-02 12:26:00,2025-07-03 03:38:00,North,Hardware,Medium,Resolved,Agent 06,Faculty,15.2,5
+TKT-00029,2025-09-11 18:34:00,,North,Software,High,In Progress,Agent 15,Contractor,,
+TKT-00030,2025-02-17 10:07:00,2025-02-18 00:19:00,North,Other,Medium,Resolved,Agent 10,Faculty,14.2,2
+TKT-00031,2025-12-17 22:29:00,2025-12-18 08:53:00,North,Network,High,Resolved,Agent 01,Contractor,10.4,1
+TKT-00032,2025-08-06 04:55:00,,Central,Email,Medium,In Progress,Agent 01,Faculty,,
+TKT-00033,2025-02-09 06:49:00,2025-02-09 13:07:00,West,Email,Medium,Closed,Agent 13,Contractor,6.3,3
+TKT-00034,2025-02-11 15:57:00,2025-02-11 19:39:00,Central,Network,Medium,Resolved,Agent 20,Employee,3.7,5
+TKT-00035,2025-01-25 11:35:00,2025-01-26 04:11:00,Central,Hardware,High,Resolved,Agent 03,Employee,16.6,2
+TKT-00036,2025-07-30 03:27:00,2025-07-30 09:39:00,North,Hardware,urgent,Resolved,Agent 11,Faculty,6.2,5
+TKT-00037,2025-05-24 19:19:00,,East,Network,High,Open,Agent 01,Student,,
+TKT-00038,2025-03-08 21:14:00,2025-03-09 00:50:00,South,Software,Medium,Resolved,Agent 01,Employee,3.6,1
+TKT-00039,2025-05-28 22:41:00,,North,Email,High,Pending,Agent 07,Contractor,,
+TKT-00040,2025-07-31 18:37:00,2025-08-01 05:31:00,West,Email,Low,Closed,Agent 17,Student,10.9,4
+TKT-00041,2025-05-21 16:38:00,2025-05-22 21:14:00,North,Software,Low,Resolved,Agent 09,Faculty,28.6,2
+TKT-00042,2025-09-26 07:26:00,,South,Access,Medium,Pending,Agent 14,Contractor,,
+TKT-00043,2025-11-08 11:46:00,2025-11-09 04:52:00,South,Network,High,Closed,Agent 16,Faculty,17.1,1
+TKT-00044,2025-04-16 04:44:00,,Central,Software,High,Open,Agent 03,Contractor,,
+TKT-00045,2025-08-13 15:05:00,,West,Access,Low,Pending,Agent 03,Contractor,,
+TKT-00046,2025-12-16 04:48:00,,Central,Network,High,In Progress,Agent 19,Employee,,
+TKT-00047,2025-04-03 17:35:00,2025-04-04 08:29:00,North,Hardware,Medium,Resolved,Agent 12,Faculty,14.9,3
+TKT-00048,2025-09-23 18:55:00,,West,Network,Medium,Pending,Agent 17,Employee,,
+TKT-00049,2025-10-14 02:43:00,,North,Access,Medium,In Progress,Agent 05,Faculty,,
+TKT-00050,2025-09-24 08:44:00,2025-09-24 17:26:00,Central,Access,Medium,Resolved,Agent 20,Employee,8.7,1
+TKT-00051,not-a-date,2025-12-09 00:44:00,Central,Software,High,Closed,Agent 19,Employee,11.3,2
+TKT-00052,2025-08-26 23:00:00,,West,Other,Low,Open,Agent 18,Faculty,,
+TKT-00053,2025-02-14 02:28:00,2025-02-14 04:34:00,East,Access,Low,Resolved,Agent 20,Student,2.1,2
+TKT-00054,2025-06-11 00:18:00,2025-06-11 10:24:00,South,Email,High,Resolved,Agent 20,Contractor,10.1,5
+TKT-00055,2025-01-16 02:39:00,2025-01-16 14:09:00,Central,Access,High,Resolved,Agent 05,Employee,11.5,3
+TKT-00056,2025-02-22 20:46:00,2025-02-23 01:40:00,Central,Software,Critical,Closed,Agent 01,Contractor,4.9,4
+TKT-00057,2025-12-24 19:57:00,,South,Email,Low,Open,Agent 20,Contractor,,
+TKT-00058,2025-02-13 18:50:00,2025-02-14 18:14:00,West,Email,Low,Resolved,Agent 02,Contractor,23.4,3
+TKT-00059,2025-02-26 19:44:00,,East,Software,Medium,In Progress,Agent 20,Faculty,,
+TKT-00060,2025-08-12 12:03:00,,East,Network,Low,Open,Agent 15,Student,,
+TKT-00061,2025-03-05 08:05:00,2025-03-05 12:41:00,East,Software,Critical,Resolved,Agent 16,Student,-4.0,1
+TKT-00062,2025-04-01 22:32:00,2025-04-02 18:56:00,South,Network,High,Closed,Agent 10,Faculty,20.4,4
+TKT-00063,2025-05-28 21:28:00,2025-05-29 02:16:00,North,Hardware,Low,Resolved,Agent 07,Student,4.8,4
+TKT-00064,2025-12-21 09:09:00,2025-12-21 15:51:00,East,Software,Medium,Resolved,Agent 10,Student,6.7,1
+TKT-00065,2025-03-24 02:34:00,2025-03-24 17:34:00,East,Network,High,Closed,Agent 14,Student,15.0,3
+TKT-00066,2025-03-13 10:31:00,,West,Software,Medium,In Progress,Agent 12,Contractor,,
+TKT-00067,2025-02-16 22:51:00,2025-02-17 03:33:00,East,Network,High,Resolved,Agent 01,Employee,4.7,1
+TKT-00068,2025-01-27 20:50:00,2025-01-28 15:08:00,East,Hardware,Medium,Resolved,Agent 04,Contractor,18.3,1
+TKT-00069,2025-06-09 19:42:00,2025-06-09 22:06:00,Central,Software,Low,Closed,Agent 11,Contractor,2.4,1
+TKT-00070,2025-12-30 10:46:00,,West,Software,High,In Progress,Agent 08,Contractor,,
+TKT-00071,2025-08-22 08:00:00,2025-08-23 01:54:00,West,Software,Medium,Resolved,Agent 04,Contractor,17.9,3
+TKT-00072,2025-03-15 20:48:00,2025-03-16 21:30:00,Central,Hardware,Medium,Resolved,Agent 01,Student,24.7,3
+TKT-00073,2025-06-21 22:09:00,2025-06-22 13:21:00,West,Software,High,Resolved,Agent 05,Contractor,15.2,3
+TKT-00074,2025-09-21 11:00:00,2025-09-21 19:30:00,North,Software,High,Closed,Agent 16,Contractor,8.5,4
+TKT-00075,2025-01-22 17:21:00,,South,Network,Medium,Open,Agent 10,Faculty,,
+TKT-00076,2025-10-08 16:51:00,2025-10-08 20:03:00,North,Network,High,Closed,Agent 18,Contractor,3.2,8
+TKT-00077,2025-07-08 02:01:00,2025-07-08 19:55:00,South,Email,High,Resolved,Agent 06,Employee,17.9,4
+TKT-00078,2025-12-05 16:26:00,2025-12-05 20:56:00,East,Software,Medium,Resolved,Agent 06,Faculty,4.5,5
+TKT-00079,2025-10-21 14:52:00,,East,Access,High,In Progress,Agent 06,Contractor,,
+TKT-00080,2025-08-16 18:27:00,2025-08-16 23:15:00,Central,Hardware,High,Resolved,Agent 09,Contractor,4.8,1
+TKT-00081,2025-12-26 03:17:00,2025-12-26 06:17:00,North,Access,High,Resolved,Agent 03,Contractor,3.0,3
+TKT-00082,2025-11-16 23:51:00,,East,Other,Medium,In Progress,Agent 13,Employee,,
+TKT-00083,2025-03-23 13:32:00,2025-03-23 15:26:00,Central,Other,High,Resolved,Agent 08,Employee,1.9,5
+TKT-00084,2025-09-04 18:42:00,,South,Email,High,In Progress,Agent 17,Student,,
+TKT-00085,2025-01-18 21:14:00,2025-01-19 03:08:00,Central,Network,High,Resolved,Agent 11,Contractor,5.9,3
+TKT-00086,2025-09-13 21:36:00,2025-09-15 16:24:00,West,Software,High,Resolved,Agent 15,Faculty,42.8,3
+TKT-00087,2025-05-25 02:16:00,2025-05-25 04:40:00,West,Email,Low,Resolved,Agent 07,Faculty,2.4,5
+TKT-00088,2025-08-21 07:46:00,,East,Hardware,Medium,Pending,Agent 18,Faculty,,
+TKT-00089,2025-09-26 14:03:00,2025-09-27 17:45:00,South,Email,Medium,Resolved,Agent 08,Employee,27.7,3
+TKT-00090,2025-01-07 07:27:00,2025-01-07 17:03:00,Central,Access,Medium,Resolved,Agent 20,Contractor,9.6,2
+TKT-00091,2025-05-07 21:23:00,2025-05-07 21:47:00,South,Software,High,Closed,,Faculty,0.4,1
+TKT-00092,2025-04-20 20:14:00,,North,Software,Low,Open,Agent 06,Employee,,
+TKT-00093,2025-07-24 06:47:00,2025-07-24 13:11:00,Central,Email,Medium,Resolved,Agent 20,Faculty,6.4,5
+TKT-00094,2025-04-08 18:28:00,2025-04-09 01:22:00,North,Network,Low,Closed,Agent 19,Student,6.9,1
+TKT-00095,2025-01-14 22:57:00,2025-01-15 03:21:00,East,Hardware,Low,Resolved,Agent 02,Contractor,4.4,2
+TKT-00096,2025-01-18 01:51:00,,North,Software,Low,In Progress,Agent 09,Employee,,
+TKT-00097,2025-12-23 07:29:00,2025-12-23 11:23:00,South,Software,Low,Resolved,Agent 03,Faculty,3.9,2
+TKT-00098,2025-06-28 00:19:00,,East,Network,High,Open,Agent 06,Employee,,
+TKT-00099,2025-04-28 14:14:00,2025-04-29 06:44:00,West,Network,High,Resolved,Agent 07,Student,16.5,3
+TKT-00100,2025-11-12 17:11:00,,North,Hardware,Low,Open,Agent 02,Employee,,
+TKT-00101,2025-12-07 04:48:00,2025-12-08 02:00:00,North,Hardware,Medium,Resolved,Agent 14,Contractor,21.2,3
+TKT-00102,2025-01-02 06:51:00,,Central,Network,Low,In Progress,Agent 18,Student,,
+TKT-00103,2025-04-03 05:55:00,,North,Network,Medium,Pending,Agent 08,Faculty,,
+TKT-00104,2025-10-24 03:19:00,2025-10-24 19:31:00,East,Email,Medium,Resolved,Agent 09,Contractor,16.2,1
+TKT-00105,2025-09-26 08:23:00,,North,Hardware,High,In Progress,Agent 07,Faculty,,
+TKT-00106,2025-10-29 07:07:00,2025-10-29 10:49:00,Central,Network,Low,Resolved,Agent 16,Faculty,3.7,1
+TKT-00107,2025-12-28 06:00:00,2025-12-28 12:24:00,South,Hardware,Critical,Closed,Agent 03,Student,6.4,3
+TKT-00108,2025-03-02 14:10:00,2025-03-03 03:04:00,South,Hardware,Medium,Resolved,Agent 04,Employee,12.9,1
+TKT-00109,2025-08-06 03:13:00,2025-08-06 15:43:00,North,Email,Medium,Closed,Agent 12,Faculty,12.5,4
+TKT-00110,2025-10-06 13:16:00,2025-10-06 21:34:00,West,Other,Medium,Closed,Agent 08,Faculty,8.3,3
+TKT-00111,2025-05-29 22:05:00,,East,Email,Medium,in progress,Agent 03,Student,,
+TKT-00112,2025-12-17 06:10:00,,South,Software,High,Open,Agent 05,Student,,
+TKT-00113,2025-06-21 21:44:00,2025-06-22 23:56:00,North,Email,Medium,Closed,Agent 15,Contractor,26.2,5
+TKT-00114,2025-09-13 20:51:00,,West,Hardware,Medium,In Progress,Agent 10,Employee,,
+TKT-00115,2025-03-18 23:59:00,2025-03-19 12:35:00,South,Access,High,Resolved,Agent 12,Faculty,12.6,2
+TKT-00116,2025-05-30 00:36:00,2025-05-30 12:30:00,South,Other,Medium,Resolved,Agent 08,Student,11.9,1
+TKT-00117,2025-04-23 16:02:00,2025-04-24 01:20:00,South,Other,Medium,Resolved,Agent 07,Student,9.3,3
+TKT-00118,2025-03-15 23:11:00,2025-03-16 03:17:00,North,Network,Medium,Resolved,Agent 01,Employee,4.1,4
+TKT-00119,2025-09-03 11:53:00,,North,Software,Medium,In Progress,Agent 07,Contractor,,
+TKT-00120,2025-10-10 21:06:00,2025-10-11 03:42:00,Central,Other,Critical,Resolved,Agent 05,Faculty,6.6,3
+TKT-00121,2025-02-05 19:50:00,2025-02-06 03:26:00,North,Network,Medium,Resolved,Agent 06,Student,7.6,3
+TKT-00122,2025-07-11 17:44:00,,South,Software,Medium,In Progress,Agent 01,Contractor,,
+TKT-00123,2025-01-16 04:36:00,2025-01-16 14:48:00,Central,Hardware,High,Resolved,Agent 13,Employee,10.2,4
+TKT-00124,2025-05-31 01:26:00,,East,Software,High,Open,Agent 18,Faculty,,
+TKT-00125,2025-05-04 12:31:00,2025-05-04 23:07:00,North,Software,Medium,Resolved,Agent 19,Student,10.6,3
+TKT-00126,2025-04-14 11:27:00,2025-04-14 21:15:00,East,Network,Medium,Resolved,Agent 02,Student,9.8,5
+TKT-00127,2025-12-14 03:09:00,2025-12-14 20:39:00,Central,Network,Medium,Resolved,Agent 01,Employee,17.5,2
+TKT-00128,2025-12-01 14:04:00,2025-12-02 03:28:00,East,Software,Medium,Resolved,Agent 14,Student,13.4,3
+TKT-00129,2025-01-19 22:20:00,,West,Email,Medium,In Progress,Agent 16,Contractor,,
+TKT-00130,2025-03-19 05:55:00,2025-03-19 13:55:00,East,Network,High,Resolved,Agent 20,Student,8.0,3
+TKT-00131,2025-10-19 03:26:00,,North,Access,Medium,Pending,Agent 13,Student,,
+TKT-00132,2025-06-01 17:43:00,2025-06-02 07:13:00,East,Access,Medium,Resolved,Agent 12,Employee,13.5,1
+TKT-00133,2025-09-05 23:50:00,,West,Hardware,Medium,Open,Agent 15,Student,,
+TKT-00134,2025-12-29 10:31:00,,West,Access,Medium,Pending,Agent 08,Faculty,,
+TKT-00135,2025-09-27 09:24:00,2025-09-28 02:30:00,West,Network,High,Closed,Agent 19,Student,17.1,2
+TKT-00136,2025-09-12 09:27:00,,East,Hardware,Low,In Progress,Agent 03,Faculty,,
+TKT-00137,2025-09-25 15:18:00,,North,Software,Low,In Progress,Agent 19,Contractor,,
+TKT-00138,2025-10-02 05:54:00,2025-10-02 20:54:00,West,Hardware,Medium,Resolved,Agent 19,Contractor,15.0,4
+TKT-00139,2025-03-15 23:32:00,2025-03-16 04:50:00,West,Access,Critical,Closed,Agent 06,Faculty,5.3,5
+TKT-00140,2025-07-09 09:26:00,,West,Hardware,Medium,Open,Agent 20,Faculty,,
+TKT-00141,2025-05-13 10:10:00,2025-05-14 01:58:00,Central,Email,Medium,Closed,Agent 17,Student,15.8,5
+TKT-00142,2025-03-31 09:54:00,,North,Other,High,Pending,Agent 15,Contractor,,
+TKT-00143,2025-10-07 05:45:00,2025-10-07 18:45:00,West,Network,Medium,Resolved,Agent 13,Student,13.0,3
+TKT-00144,2025-05-13 09:17:00,2025-05-13 18:35:00,South,Email,High,Resolved,Agent 10,Contractor,9.3,1
+TKT-00145,2025-11-03 05:08:00,2025-11-03 09:38:00,East,Email,Low,Resolved,Agent 20,Employee,4.5,3
+TKT-00146,2025-05-27 14:52:00,2025-05-28 04:04:00,Central,Other,Low,Resolved,Agent 10,Contractor,13.2,2
+TKT-00147,2025-08-31 10:06:00,2025-08-31 19:54:00,East,Email,Low,Resolved,Agent 12,Contractor,9.8,4
+TKT-00148,2025-01-01 23:01:00,,Central,Network,Low,In Progress,Agent 03,Contractor,,
+TKT-00149,2025-04-27 07:17:00,,East,Software,Low,In Progress,Agent 16,Student,,
+TKT-00150,2025-04-29 18:40:00,2025-04-30 19:52:00,Central,Email,Medium,Resolved,Agent 04,Student,25.2,2
+TKT-00151,2025-11-22 06:08:00,2025-11-22 10:14:00,South,Email,Low,Resolved,Agent 11,Employee,4.1,1
+TKT-00152,2025-02-01 10:51:00,,West,Hardware,High,Open,Agent 07,Employee,,
+TKT-00153,2025-01-10 03:03:00,,Central,Email,Medium,Open,Agent 01,Employee,,
+TKT-00154,2025-06-04 09:32:00,2025-06-04 19:14:00,West,Software,High,Closed,Agent 07,Student,9.7,3
+TKT-00155,2025-03-22 15:12:00,2025-03-23 10:24:00,South,Access,Low,Resolved,Agent 04,Employee,19.2,2
+TKT-00156,2025-09-13 23:51:00,2025-09-14 09:33:00,North,Access,Medium,Resolved,Agent 20,Contractor,9.7,3
+TKT-00157,2025-03-12 14:13:00,,North,Access,Medium,In Progress,Agent 12,Faculty,,
+TKT-00158,2025-07-21 09:49:00,2025-07-21 11:13:00,Central,Access,Low,Resolved,Agent 13,Student,1.4,3
+TKT-00159,2025-04-05 18:06:00,2025-04-06 07:12:00,Central,Network,Medium,Resolved,Agent 10,Faculty,13.1,4
+TKT-00160,2025-09-04 20:03:00,,West,Hardware,Medium,Open,Agent 13,Contractor,,
+TKT-00161,2025-03-04 20:53:00,,East,Network,Medium,Pending,Agent 02,Student,,
+TKT-00162,2025-03-20 11:35:00,2025-03-20 14:29:00,Central,Software,High,Resolved,Agent 02,Faculty,2.9,1
+TKT-00163,2025-01-29 03:39:00,2025-01-30 17:27:00,Central,Software,Medium,Resolved,Agent 19,Faculty,37.8,3
+TKT-00164,2025-03-16 19:53:00,2025-03-16 20:41:00,North,Other,Low,Resolved,Agent 03,Employee,0.8,5
+TKT-00165,2025-12-18 18:06:00,2025-12-19 01:54:00,Central,Network,Critical,Resolved,Agent 10,Contractor,7.8,1
+TKT-00166,2025-07-30 21:48:00,2025-07-30 22:12:00,East,Hardware,Critical,Closed,Agent 10,Contractor,0.4,2
+TKT-00167,2025-10-18 14:28:00,2025-10-19 12:52:00,North,Software,Low,Resolved,Agent 12,Student,22.4,4
+TKT-00168,2025-05-30 10:25:00,,West,Access,Critical,Pending,Agent 08,Contractor,,
+TKT-00169,2025-05-01 06:27:00,2025-05-01 12:15:00,South,Network,Medium,Closed,Agent 12,Employee,5.8,2
+TKT-00170,2025-07-14 02:18:00,2025-07-14 09:06:00,North,Access,Medium,Resolved,Agent 11,Student,6.8,3
+TKT-00171,2025-10-29 23:55:00,2025-10-30 07:07:00,West,Network,High,Resolved,Agent 19,Contractor,7.2,3
+TKT-00172,2025-12-24 00:36:00,2025-12-24 21:54:00,North,Access,Medium,Resolved,Agent 05,Student,21.3,2
+TKT-00173,2025-06-20 10:00:00,,Central,Email,Medium,Open,Agent 08,Contractor,,
+TKT-00174,2025-07-26 01:16:00,2025-07-26 18:34:00,South,Hardware,High,Closed,Agent 11,Contractor,17.3,5
+TKT-00175,2025-11-07 04:55:00,2025-11-07 19:49:00,East,Email,Medium,Resolved,Agent 05,Faculty,14.9,4
+TKT-00176,2025-12-25 17:36:00,2025-12-26 10:30:00,North,Software,Medium,Resolved,Agent 03,Employee,16.9,2
+TKT-00177,2025-09-15 07:43:00,2025-09-16 05:01:00,Central,Hardware,Medium,Resolved,Agent 13,Faculty,21.3,1
+TKT-00178,2025-05-18 18:37:00,2025-05-19 03:25:00,Central,Hardware,Medium,Closed,Agent 05,Student,8.8,2
+TKT-00179,2025-03-09 02:30:00,,Central,Software,High,Pending,Agent 05,Employee,,
+TKT-00180,2025-08-01 15:59:00,2025-08-02 05:17:00,Central,Access,Medium,Resolved,Agent 08,Contractor,13.3,3
+TKT-00181,2025-12-16 15:02:00,,South,Access,Medium,Open,Agent 01,Student,,
+TKT-00182,2025-12-08 18:50:00,,Central,Hardware,Low,Open,Agent 04,Faculty,,
+TKT-00183,2025-07-15 01:54:00,2025-07-15 03:42:00,Central,Network,Medium,Resolved,Agent 02,Contractor,1.8,1
+TKT-00184,2025-07-07 06:11:00,,Central,Hardware,High,In Progress,Agent 11,Contractor,,
+TKT-00185,2025-02-16 23:37:00,,Central,Other,Low,In Progress,Agent 07,Faculty,,
+TKT-00186,2025-05-22 13:57:00,2025-05-22 21:33:00,Central,Other,High,Closed,Agent 06,Student,7.6,1
+TKT-00187,2025-05-23 02:05:00,2025-05-24 03:05:00,North,Hardware,High,Resolved,Agent 19,Student,25.0,1
+TKT-00188,2025-11-11 04:16:00,,Central,Software,Medium,Pending,Agent 18,Contractor,,
+TKT-00189,2025-01-15 05:33:00,2025-01-15 21:15:00,North,Hardware,Low,Resolved,Agent 06,Faculty,15.7,4
+TKT-00190,2025-08-17 19:12:00,,West,Email,Medium,Open,Agent 19,Employee,,
+TKT-00191,2025-05-07 02:05:00,,Central,Software,Medium,Pending,Agent 08,Student,,
+TKT-00192,2025-10-09 02:32:00,2025-10-09 19:38:00,North,Software,Medium,Closed,Agent 14,Contractor,17.1,4
+TKT-00193,2025-11-26 04:42:00,2025-11-26 16:18:00,Central,Software,Low,Closed,Agent 19,Student,11.6,2
+TKT-00194,2025-12-30 02:29:00,2025-12-31 02:59:00,West,Network,Medium,Resolved,Agent 12,Faculty,24.5,1
+TKT-00195,2025-08-07 23:01:00,2025-08-08 12:55:00,East,Email,Medium,Resolved,Agent 15,Contractor,13.9,5
+TKT-00196,2025-06-06 10:38:00,2025-06-07 05:14:00,East,Email,High,Resolved,Agent 14,Faculty,18.6,2
+TKT-00197,2025-08-07 10:37:00,2025-08-07 13:13:00,Central,Network,High,Resolved,Agent 07,Employee,2.6,2
+TKT-00198,2025-03-14 08:37:00,2025-03-14 11:07:00,East,Access,High,Resolved,Agent 03,Student,2.5,1
+TKT-00199,2025-05-25 06:19:00,,East,Email,High,In Progress,Agent 17,Employee,,
+TKT-00200,2025-10-02 08:47:00,2025-10-02 18:23:00,East,Hardware,Medium,Resolved,Agent 17,Faculty,9.6,1
+TKT-00201,2025-01-26 10:28:00,,South,Email,High,Open,Agent 09,Student,,
+TKT-00202,2025-10-27 06:14:00,2025-10-27 07:14:00,South,Software,Low,Resolved,Agent 08,Employee,1.0,2
+TKT-00203,2025-03-08 06:21:00,2025-03-08 08:15:00,North,Network,Medium,Resolved,Agent 02,Contractor,1.9,2
+TKT-00204,2025-07-01 15:38:00,2025-07-01 20:14:00,East,Email,Critical,Closed,Agent 18,Student,4.6,3
+TKT-00205,2025-10-05 01:42:00,2025-10-05 13:54:00,North,Network,Medium,Resolved,Agent 13,Contractor,12.2,5
+TKT-00206,2025-02-09 17:13:00,,West,Email,High,Pending,Agent 18,Employee,,
+TKT-00207,2025-11-21 03:18:00,2025-11-21 04:54:00,West,Software,Medium,Closed,Agent 19,Faculty,1.6,2
+TKT-00208,2025-03-20 04:13:00,2025-03-20 05:43:00,North,Hardware,Critical,Resolved,Agent 14,Employee,1.5,4
+TKT-00209,2025-03-06 05:48:00,2025-03-06 07:42:00,South,Software,Critical,Resolved,Agent 14,Contractor,1.9,2
+TKT-00210,2025-05-05 23:33:00,2025-05-06 07:45:00,South,Software,Medium,Resolved,Agent 12,Student,8.2,4
+TKT-00211,2025-11-01 20:12:00,,Central,Hardware,Medium,Pending,Agent 01,Employee,,
+TKT-00212,2025-03-17 21:31:00,2025-03-17 22:13:00,South,Email,Low,Resolved,Agent 15,Employee,0.7,1
+TKT-00213,2025-07-25 09:26:00,,East,Email,High,In Progress,Agent 03,Contractor,,
+TKT-00214,2025-03-02 09:39:00,,East,Other,Medium,In Progress,Agent 02,Contractor,,
+TKT-00215,2025-12-20 02:24:00,2025-12-20 16:18:00,East,Software,Low,Resolved,Agent 05,Contractor,13.9,3
+TKT-00216,2025-10-20 15:15:00,2025-10-21 05:21:00,North,Software,Medium,Resolved,Agent 19,Student,14.1,5
+TKT-00217,2025-08-19 09:15:00,,North,Hardware,High,In Progress,Agent 04,Employee,,
+TKT-00218,2025-05-24 22:36:00,2025-05-25 18:30:00,Central,Email,Medium,Resolved,Agent 02,Faculty,19.9,3
+TKT-00219,2025-10-05 14:07:00,,Central,Email,Critical,In Progress,Agent 09,Employee,,
+TKT-00220,2025-11-16 04:31:00,,West,Access,High,In Progress,Agent 06,Student,,
+TKT-00221,2025-02-13 23:14:00,2025-02-14 04:44:00,Central,Network,Medium,Closed,Agent 08,Contractor,5.5,2
+TKT-00222,2025-10-10 17:17:00,,West,Network,Low,In Progress,Agent 10,Contractor,,
+TKT-00223,2025-01-03 17:48:00,2025-01-03 23:18:00,Central,Other,Medium,Closed,Agent 13,Contractor,5.5,1
+TKT-00224,2025-04-14 12:47:00,,West,Software,Critical,Open,Agent 07,Employee,,
+TKT-00225,2025-10-09 04:20:00,,Central,Network,High,Open,Agent 01,Student,,
+TKT-00226,2025-03-22 22:42:00,2025-03-23 05:00:00,East,Network,Medium,Resolved,Agent 07,Contractor,6.3,2
+TKT-00227,2025-06-01 22:52:00,,North,Access,Medium,Open,Agent 05,Faculty,,
+TKT-00228,2025-09-26 21:17:00,2025-09-26 22:59:00,South,Network,High,Resolved,Agent 07,Contractor,1.7,3
+TKT-00229,2025-09-17 02:38:00,2025-09-17 14:20:00,North,Access,Medium,Resolved,Agent 09,Employee,11.7,5
+TKT-00230,2025-11-02 19:03:00,,South,Network,Low,Pending,Agent 04,Contractor,,
+TKT-00231,2025-09-05 22:49:00,2025-09-06 01:31:00,South,Hardware,Medium,Resolved,Agent 02,Contractor,2.7,1
+TKT-00232,2025-01-28 00:07:00,,North,Email,Medium,In Progress,Agent 13,Student,,
+TKT-00233,2025-11-18 07:38:00,2025-11-18 10:26:00,West,Network,High,Resolved,Agent 07,Student,2.8,4
+TKT-00234,2025-10-13 06:25:00,2025-10-13 21:55:00,North,Software,High,Resolved,Agent 18,Employee,15.5,5
+TKT-00235,2025-10-07 04:18:00,,North,Software,High,Open,Agent 06,Contractor,,
+TKT-00236,2025-07-27 05:17:00,2025-07-27 15:29:00,North,Network,Medium,Closed,Agent 13,Faculty,10.2,4
+TKT-00237,2025-07-24 16:36:00,2025-07-25 09:54:00,North,Network,Medium,Resolved,Agent 17,Faculty,17.3,4
+TKT-00238,2025-03-28 20:49:00,2025-03-29 17:13:00,East,Network,High,Resolved,Agent 10,Contractor,20.4,3
+TKT-00239,2025-12-17 12:38:00,2025-12-18 04:20:00,West,Access,Low,Closed,Agent 20,Contractor,15.7,3
+TKT-00240,2025-06-14 14:10:00,2025-06-14 21:52:00,West,Software,Low,Resolved,Agent 09,Faculty,7.7,1
+TKT-00241,2025-03-20 13:58:00,2025-03-21 03:16:00,North,Other,Low,Closed,Agent 07,Student,13.3,2
+TKT-00242,2025-10-05 03:13:00,,East,Email,Medium,In Progress,Agent 17,Student,,
+TKT-00243,2025-12-31 19:13:00,2026-01-01 10:37:00,West,Software,Medium,Resolved,Agent 12,Employee,15.4,3
+TKT-00244,2025-05-05 15:43:00,2025-05-05 20:19:00,Central,Other,Medium,Closed,Agent 19,Student,4.6,2
+TKT-00245,2025-12-26 10:59:00,2025-12-27 00:05:00,North,Email,High,Resolved,Agent 07,Employee,13.1,3
+TKT-00246,2025-07-30 15:24:00,2025-07-31 01:12:00,East,Access,Medium,Resolved,Agent 11,Contractor,9.8,5
+TKT-00247,2025-06-12 01:13:00,2025-06-12 06:55:00,Central,Access,Medium,Resolved,Agent 07,Contractor,5.7,2
+TKT-00248,2025-09-08 01:00:00,,North,Network,Low,Open,Agent 03,Employee,,
+TKT-00249,2025-07-09 14:13:00,,East,Network,Low,Open,Agent 13,Contractor,,
+TKT-00250,2025-02-16 00:32:00,2025-02-16 18:08:00,North,Email,Medium,Resolved,Agent 03,Faculty,17.6,1
+TKT-00251,2025-08-07 23:57:00,2025-08-08 01:57:00,West,Network,Medium,Resolved,Agent 08,Employee,2.0,2
+TKT-00252,2025-06-25 17:21:00,2025-06-26 04:39:00,North,Network,High,Closed,Agent 05,Faculty,11.3,1
+TKT-00253,2025-02-07 20:28:00,2025-02-07 22:40:00,Central,Network,Medium,Resolved,Agent 05,Employee,2.2,1
+TKT-00254,2025-02-20 19:34:00,2025-02-21 03:46:00,Central,Software,Critical,Resolved,Agent 11,Employee,8.2,5
+TKT-00255,2025-10-06 17:58:00,2025-10-07 04:34:00,West,Email,Critical,Closed,Agent 02,Faculty,10.6,4
+TKT-00256,2025-09-16 01:42:00,2025-09-16 05:00:00,West,Email,Medium,Closed,Agent 03,Faculty,3.3,1
+TKT-00257,2025-05-15 23:10:00,,East,Software,Medium,Pending,Agent 15,Employee,,
+TKT-00258,2025-03-20 22:51:00,2025-03-21 01:57:00,East,Software,High,Resolved,Agent 13,Employee,3.1,4
+TKT-00259,2025-08-24 23:32:00,2025-08-25 04:08:00,North,Hardware,High,Resolved,Agent 16,Contractor,4.6,1
+TKT-00260,2025-04-15 12:20:00,,North,Email,Medium,Open,Agent 09,Contractor,,
+TKT-00261,2025-12-14 06:39:00,2025-12-14 14:45:00,South,Hardware,High,Closed,Agent 03,Employee,8.1,1
+TKT-00262,2025-07-17 06:27:00,2025-07-17 14:03:00,North,Network,Medium,Closed,Agent 14,Faculty,7.6,2
+TKT-00263,2025-05-17 07:39:00,2025-05-17 18:39:00,South,Hardware,Low,Resolved,Agent 10,Employee,11.0,2
+TKT-00264,2025-11-06 12:12:00,2025-11-06 17:06:00,East,Hardware,Medium,Resolved,Agent 02,Contractor,4.9,5
+TKT-00265,2025-12-10 07:01:00,2025-12-10 16:07:00,West,Network,High,Resolved,Agent 16,Contractor,9.1,5
+TKT-00266,2025-09-27 01:21:00,2025-09-27 21:51:00,East,Network,Low,Resolved,Agent 02,Student,20.5,1
+TKT-00267,2025-11-04 12:19:00,2025-11-04 18:19:00,North,Network,Critical,Resolved,Agent 03,Employee,6.0,1
+TKT-00268,2025-07-19 10:00:00,2025-07-19 15:06:00,Central,Network,Critical,Resolved,Agent 04,Student,5.1,1
+TKT-00269,2025-04-13 09:51:00,,South,Software,Medium,Pending,Agent 04,Faculty,,
+TKT-00270,2025-04-21 04:01:00,,East,Software,Medium,In Progress,Agent 04,Faculty,,
+TKT-00271,2025-09-04 08:15:00,,East,Software,Medium,In Progress,Agent 10,Faculty,,
+TKT-00272,2025-05-12 02:51:00,,East,Network,Medium,Open,Agent 07,Faculty,,
+TKT-00273,2025-01-15 13:29:00,,South,Hardware,Medium,In Progress,Agent 03,Student,,
+TKT-00274,2025-10-22 21:56:00,,West,Network,High,In Progress,Agent 20,Student,,
+TKT-00275,2025-05-05 12:09:00,2025-05-05 21:39:00,East,Network,Medium,Resolved,Agent 13,Faculty,9.5,2
+TKT-00276,2025-04-05 00:56:00,2025-04-05 07:02:00,North,Software,Medium,Resolved,Agent 19,Student,6.1,3
+TKT-00277,2025-05-21 23:20:00,2025-05-22 10:14:00,South,Software,Low,Resolved,Agent 05,Student,10.9,5
+TKT-00278,2025-01-17 12:47:00,,East,Software,High,In Progress,Agent 15,Contractor,,
+TKT-00279,2025-06-24 21:10:00,2025-06-25 02:04:00,East,Access,High,Resolved,Agent 19,Contractor,4.9,3
+TKT-00280,2025-10-09 00:05:00,,West,Access,Low,In Progress,Agent 16,Contractor,,
+TKT-00281,2025-08-08 12:51:00,2025-08-09 06:51:00,Central,Hardware,Medium,Resolved,Agent 01,Contractor,18.0,2
+TKT-00282,2025-11-07 10:02:00,2025-11-08 00:26:00,Central,Software,High,Resolved,Agent 02,Student,14.4,3
+TKT-00283,2025-04-04 08:30:00,2025-04-05 04:18:00,East,Hardware,Medium,Closed,Agent 09,Faculty,19.8,5
+TKT-00284,2025-01-03 18:29:00,2025-01-04 11:47:00,Central,Email,Low,Closed,Agent 07,Faculty,17.3,2
+TKT-00285,2025-04-07 03:55:00,,South,Hardware,Medium,In Progress,Agent 02,Student,,
+TKT-00286,2025-08-07 04:48:00,2025-08-07 09:30:00,North,Hardware,Medium,Resolved,Agent 14,Student,4.7,5
+TKT-00287,2025-04-05 04:15:00,2025-04-05 10:39:00,South,Network,High,Resolved,Agent 15,Contractor,6.4,4
+TKT-00288,2025-06-16 07:52:00,2025-06-16 11:04:00,Central,Network,Critical,Resolved,Agent 03,Faculty,3.2,3
+TKT-00289,2025-09-27 09:18:00,,North,Email,Medium,In Progress,Agent 13,Employee,,
+TKT-00290,2025-08-04 00:06:00,2025-08-04 04:12:00,West,Software,High,Resolved,Agent 09,Contractor,4.1,3
+TKT-00291,2025-02-19 20:19:00,2025-02-20 00:25:00,Central,Software,Medium,Resolved,Agent 02,Faculty,4.1,2
+TKT-00292,2025-03-10 04:41:00,2025-03-10 10:59:00,South,Network,Medium,Resolved,Agent 01,Student,6.3,2
+TKT-00293,2025-08-03 06:57:00,,South,Network,High,In Progress,Agent 02,Faculty,,
+TKT-00294,2025-06-06 23:41:00,2025-06-07 09:29:00,East,Other,Medium,Resolved,Agent 12,Employee,9.8,3
+TKT-00295,2025-01-30 17:50:00,,Central,Network,Medium,In Progress,Agent 12,Contractor,,
+TKT-00296,2025-07-11 20:02:00,,North,Network,Medium,Open,Agent 16,Faculty,,
+TKT-00297,2025-06-28 10:01:00,2025-06-28 13:55:00,North,Software,High,Resolved,Agent 15,Contractor,3.9,1
+TKT-00298,2025-03-14 06:17:00,2025-03-14 20:05:00,South,Other,High,Closed,Agent 07,Employee,13.8,4
+TKT-00299,2025-08-14 01:53:00,,North,Access,Critical,In Progress,Agent 05,Student,,
+TKT-00300,2025-03-29 11:52:00,2025-03-30 07:52:00,East,Software,Medium,Resolved,Agent 13,Contractor,20.0,5
+TKT-00301,2025-01-29 09:23:00,2025-01-29 17:35:00,South,Software,Medium,Resolved,Agent 04,Faculty,8.2,5
+TKT-00302,2025-11-04 00:57:00,2025-11-04 01:03:00,North,Software,Low,Resolved,Agent 03,Employee,0.1,1
+TKT-00303,2025-07-29 10:29:00,,South,Network,Medium,Open,Agent 03,Faculty,,
+TKT-00304,2025-06-06 02:41:00,2025-06-06 16:05:00,West,Email,Medium,Closed,Agent 02,Faculty,13.4,4
+TKT-00305,2025-12-13 06:00:00,,West,Hardware,High,Open,Agent 02,Employee,,
+TKT-00306,2025-04-20 00:53:00,2025-04-20 13:35:00,North,Email,Medium,Closed,Agent 18,Student,12.7,1
+TKT-00307,2025-07-02 21:59:00,2025-07-03 08:05:00,South,Hardware,High,Resolved,Agent 10,Contractor,10.1,4
+TKT-00308,2025-10-06 06:49:00,2025-10-07 04:55:00,East,Software,Medium,Resolved,Agent 16,Student,22.1,5
+TKT-00309,2025-05-14 00:08:00,2025-05-14 04:38:00,East,Email,Medium,Resolved,Agent 14,Student,4.5,1
+TKT-00310,2025-07-28 00:06:00,2025-07-28 10:54:00,North,Access,Critical,Resolved,Agent 17,Faculty,10.8,2
+TKT-00311,2025-10-03 20:21:00,,Central,Hardware,Medium,Pending,Agent 06,Student,,
+TKT-00312,2025-03-11 12:07:00,,West,Network,Medium,In Progress,Agent 16,Student,,
+TKT-00313,2025-11-22 09:48:00,2025-11-23 12:06:00,Central,Software,Medium,Resolved,Agent 07,Contractor,26.3,5
+TKT-00314,2025-07-02 10:11:00,2025-07-02 17:17:00,East,Network,Low,Resolved,Agent 18,Contractor,7.1,4
+TKT-00315,2025-02-15 02:11:00,,Central,Access,Low,Open,Agent 15,Employee,,
+TKT-00316,2025-01-26 01:41:00,,Central,Access,High,Open,Agent 15,Contractor,,
+TKT-00317,2025-08-02 11:19:00,2025-08-02 22:37:00,North,Access,Critical,Closed,Agent 14,Student,11.3,5
+TKT-00318,2025-07-01 03:00:00,2025-07-01 09:48:00,South,Network,Medium,Closed,Agent 18,Faculty,6.8,4
+TKT-00319,2025-08-02 08:39:00,,West,Access,High,In Progress,Agent 13,Contractor,,
+TKT-00320,2025-07-16 00:36:00,2025-07-16 06:54:00,Central,Hardware,Medium,Closed,Agent 18,Student,6.3,3
+TKT-00321,2025-03-08 05:00:00,2025-03-08 10:48:00,West,Email,Medium,Closed,Agent 17,Contractor,5.8,1
+TKT-00322,2025-09-22 08:31:00,2025-09-22 18:07:00,South,Software,Low,Resolved,Agent 04,Contractor,9.6,1
+TKT-00323,2025-03-24 08:02:00,,Central,Software,High,Open,Agent 12,Employee,,
+TKT-00324,2025-12-04 14:54:00,,Central,Software,Low,Pending,Agent 19,Contractor,,
+TKT-00325,2025-08-25 12:59:00,2025-08-25 20:11:00,East,Software,High,Closed,Agent 16,Contractor,7.2,3
+TKT-00326,2025-10-30 17:16:00,,North,Hardware,Critical,Pending,Agent 11,Contractor,,
+TKT-00327,2025-08-23 21:27:00,2025-08-24 00:21:00,West,Software,Low,Resolved,Agent 05,Employee,2.9,2
+TKT-00328,2025-11-30 13:59:00,2025-11-30 23:47:00,South,Hardware,Medium,Resolved,Agent 09,Employee,9.8,5
+TKT-00329,2025-11-30 01:54:00,2025-11-30 18:18:00,West,Email,High,Closed,Agent 13,Employee,16.4,5
+TKT-00330,2025-11-28 14:10:00,2025-11-29 00:40:00,West,Software,Low,Closed,Agent 11,Student,10.5,5
+TKT-00331,2025-04-02 03:31:00,2025-04-02 06:19:00,West,Software,Critical,Resolved,Agent 07,Employee,2.8,3
+TKT-00332,2025-02-09 15:45:00,2025-02-10 03:27:00,Central,Software,High,Resolved,Agent 18,Employee,11.7,5
+TKT-00333,2025-08-14 14:40:00,2025-08-14 20:34:00,South,Access,Medium,Closed,Agent 08,Student,5.9,4
+TKT-00334,2025-01-30 23:22:00,,North,Network,High,Open,Agent 08,Faculty,,
+TKT-00335,2025-02-27 14:15:00,,West,Email,Low,Pending,Agent 08,Employee,,
+TKT-00336,2025-04-15 20:21:00,2025-04-16 16:21:00,North,Software,Low,Resolved,Agent 05,Student,20.0,1
+TKT-00337,2025-05-27 20:46:00,2025-05-28 01:28:00,Central,Email,High,Resolved,Agent 06,Student,4.7,3
+TKT-00338,2025-12-08 22:34:00,2025-12-09 07:58:00,Central,Software,High,Resolved,Agent 03,Employee,9.4,3
+TKT-00339,2025-08-13 19:13:00,,Central,Access,Medium,Open,Agent 17,Faculty,,
+TKT-00340,2025-06-29 07:46:00,2025-06-30 08:58:00,South,Software,Medium,Resolved,Agent 18,Student,25.2,5
+TKT-00341,2025-11-28 23:21:00,2025-11-29 12:39:00,South,Other,Medium,Resolved,Agent 02,Student,13.3,4
+TKT-00342,2025-03-30 23:04:00,2025-03-31 03:58:00,West,Network,High,Closed,Agent 11,Faculty,4.9,2
+TKT-00343,2025-04-02 19:22:00,2025-04-03 08:52:00,North,Access,High,Closed,Agent 17,Contractor,13.5,2
+TKT-00344,2025-09-24 22:47:00,,North,Access,High,Pending,Agent 09,Employee,,
+TKT-00345,2025-10-25 09:44:00,2025-10-25 20:26:00,East,Network,Critical,Resolved,Agent 12,Student,10.7,5
+TKT-00346,2025-09-09 09:54:00,,South,Software,Medium,Open,Agent 08,Contractor,,
+TKT-00347,2025-08-10 01:44:00,2025-08-10 08:50:00,East,Network,Medium,Resolved,Agent 07,Faculty,7.1,2
+TKT-00348,2025-07-02 02:28:00,2025-07-03 04:16:00,West,Email,High,Resolved,Agent 17,Employee,25.8,3
+TKT-00349,2025-08-31 06:47:00,2025-08-31 17:11:00,West,Software,High,Resolved,Agent 08,Student,10.4,1
+TKT-00350,2025-11-16 05:59:00,,East,Email,Low,Open,Agent 01,Contractor,,
+TKT-00351,2025-05-24 22:52:00,2025-05-25 03:10:00,West,Access,Medium,Resolved,Agent 17,Faculty,4.3,5
+TKT-00352,2025-04-24 05:21:00,2025-04-24 06:09:00,North,Access,Critical,Resolved,Agent 20,Employee,0.8,2
+TKT-00353,2025-07-03 12:59:00,2025-07-03 17:05:00,Central,Hardware,Medium,Closed,Agent 17,Student,4.1,1
+TKT-00354,2025-04-03 17:50:00,,West,Hardware,Medium,Open,Agent 18,Employee,,
+TKT-00355,2025-09-16 07:11:00,2025-09-16 15:17:00,East,Software,Medium,Resolved,Agent 06,Faculty,8.1,1
+TKT-00356,2025-07-29 23:05:00,,Central,Email,Low,In Progress,Agent 08,Student,,
+TKT-00357,2025-10-13 04:12:00,2025-10-13 05:36:00,Central,Software,Medium,Resolved,Agent 05,Employee,1.4,1
+TKT-00358,2025-07-27 21:24:00,,West,Email,High,In Progress,Agent 12,Faculty,,
+TKT-00359,2025-06-09 15:45:00,2025-06-10 12:57:00,Central,Hardware,Medium,Resolved,Agent 02,Faculty,21.2,1
+TKT-00360,2025-11-04 19:59:00,,North,Hardware,High,Open,Agent 01,Employee,,
+TKT-00361,2025-10-03 14:21:00,2025-10-04 09:51:00,East,Access,Medium,Resolved,Agent 03,Employee,19.5,4
+TKT-00362,2025-03-22 08:18:00,2025-03-22 12:48:00,South,Access,High,Closed,Agent 11,Contractor,4.5,4
+TKT-00363,2025-01-28 11:44:00,2025-01-28 18:50:00,East,Other,High,Closed,Agent 13,Contractor,7.1,4
+TKT-00364,2025-05-03 23:00:00,2025-05-04 00:42:00,East,Hardware,Medium,Resolved,Agent 12,Faculty,1.7,4
+TKT-00365,2025-03-09 21:09:00,,East,Hardware,High,In Progress,Agent 01,Student,,
+TKT-00366,2025-01-11 11:33:00,2025-01-11 23:51:00,North,Software,Medium,Resolved,Agent 19,Faculty,12.3,1
+TKT-00367,2025-11-17 22:58:00,2025-11-18 04:28:00,Central,Access,Medium,Resolved,Agent 03,Employee,5.5,5
+TKT-00368,2025-06-14 13:27:00,2025-06-14 20:21:00,Central,Email,High,Closed,Agent 13,Faculty,6.9,1
+TKT-00369,2025-03-11 18:22:00,2025-03-12 08:16:00,East,Network,Medium,Resolved,Agent 12,Employee,13.9,1
+TKT-00370,2025-10-08 17:22:00,,East,Software,Medium,Open,Agent 07,Faculty,,
+TKT-00371,2025-10-04 06:56:00,,North,Access,Medium,In Progress,Agent 10,Contractor,,
+TKT-00372,2025-06-01 16:31:00,2025-06-02 10:07:00,Central,Software,Low,Resolved,Agent 03,Student,17.6,5
+TKT-00373,2025-03-23 00:45:00,2025-03-23 06:51:00,West,Network,Low,Resolved,Agent 03,Student,6.1,1
+TKT-00374,2025-05-27 07:31:00,2025-05-27 23:49:00,South,Hardware,Low,Resolved,Agent 11,Student,16.3,2
+TKT-00375,2025-05-30 00:29:00,2025-05-31 06:53:00,Central,Hardware,Low,Resolved,Agent 13,Faculty,30.4,3
+TKT-00376,2025-12-27 17:05:00,2025-12-28 02:05:00,East,Other,Medium,Closed,Agent 09,Student,9.0,1
+TKT-00377,2025-06-06 23:28:00,2025-06-07 08:22:00,South,Access,Critical,Resolved,Agent 13,Faculty,8.9,5
+TKT-00378,2025-02-24 12:32:00,2025-02-25 12:02:00,Central,Access,Medium,Resolved,Agent 05,Student,23.5,4
+TKT-00379,2025-10-12 23:33:00,2025-10-13 01:57:00,North,Hardware,High,Resolved,Agent 09,Faculty,2.4,3
+TKT-00380,2025-05-14 08:41:00,2025-05-14 23:11:00,West,Network,Medium,Closed,Agent 18,Faculty,14.5,2
+TKT-00381,2025-09-17 02:54:00,2025-09-17 06:24:00,South,Hardware,Critical,Resolved,Agent 14,Student,3.5,4
+TKT-00382,2025-06-02 03:19:00,,Central,Email,Critical,Open,Agent 04,Employee,,
+TKT-00383,2025-10-11 04:08:00,2025-10-11 13:08:00,West,Email,Medium,Resolved,Agent 04,Faculty,9.0,5
+TKT-00384,2025-02-23 19:39:00,2025-02-24 00:21:00,Central,Hardware,Medium,Resolved,Agent 17,Student,4.7,1
+TKT-00385,2025-07-29 23:10:00,2025-07-30 09:04:00,South,Network,High,Resolved,Agent 19,Employee,9.9,4
+TKT-00386,2025-09-06 17:13:00,2025-09-08 01:13:00,West,Email,Medium,Resolved,Agent 04,Employee,32.0,4
+TKT-00387,2025-03-30 11:03:00,2025-03-30 16:39:00,West,Network,Low,Closed,Agent 16,Contractor,5.6,3
+TKT-00388,2025-11-13 13:02:00,,East,Access,Medium,Pending,Agent 16,Employee,,
+TKT-00389,2025-08-15 19:38:00,2025-08-16 02:44:00,East,Software,High,Resolved,Agent 11,Employee,7.1,2
+TKT-00390,2025-01-30 18:45:00,,East,Software,High,In Progress,Agent 14,Faculty,,
+TKT-00391,2025-04-12 21:42:00,2025-04-13 05:12:00,East,Other,Low,Resolved,Agent 05,Faculty,7.5,3
+TKT-00392,2025-02-11 13:10:00,,South,Hardware,Medium,Open,Agent 01,Faculty,,
+TKT-00393,2025-08-22 09:28:00,2025-08-23 09:34:00,West,Hardware,Medium,Resolved,Agent 15,Faculty,24.1,5
+TKT-00394,2025-01-02 07:11:00,,West,Access,Medium,Pending,Agent 16,Student,,
+TKT-00395,2025-06-13 09:44:00,2025-06-14 23:50:00,West,Other,Medium,Closed,Agent 19,Student,38.1,1
+TKT-00396,2025-10-29 15:01:00,2025-10-30 02:19:00,West,Network,Medium,Closed,Agent 11,Student,11.3,2
+TKT-00397,2025-08-07 19:26:00,2025-08-08 00:32:00,North,Software,High,Resolved,Agent 09,Employee,5.1,4
+TKT-00398,2025-01-24 10:19:00,,North,Other,High,In Progress,Agent 02,Contractor,,
+TKT-00399,2025-01-05 21:39:00,2025-01-06 13:51:00,South,Network,Medium,Resolved,Agent 05,Faculty,16.2,2
+TKT-00400,2025-10-13 19:45:00,2025-10-14 08:33:00,West,Software,Medium,Resolved,Agent 11,Employee,12.8,5
+TKT-00401,2025-03-06 20:23:00,2025-03-07 04:53:00,Central,Network,Low,Resolved,Agent 04,Employee,8.5,5
+TKT-00402,2025-12-14 05:11:00,2025-12-14 08:23:00,North,Other,High,Closed,Agent 14,Student,3.2,1
+TKT-00403,2025-01-09 22:16:00,2025-01-10 20:22:00,South,Software,High,Closed,Agent 04,Employee,22.1,4
+TKT-00404,2025-09-03 19:16:00,2025-09-04 19:34:00,Central,Software,Low,Resolved,Agent 07,Faculty,24.3,1
+TKT-00405,2025-04-11 13:15:00,2025-04-11 16:51:00,North,Access,Critical,Resolved,Agent 14,Employee,3.6,2
+TKT-00406,2025-09-21 12:45:00,,North,Email,Low,In Progress,Agent 08,Employee,,
+TKT-00407,2025-04-21 14:10:00,,East,Other,Low,Open,Agent 13,Employee,,
+TKT-00408,2025-09-26 01:42:00,2025-09-26 04:48:00,North,Email,Low,Resolved,Agent 12,Student,3.1,1
+TKT-00409,2025-06-26 07:02:00,2025-06-26 08:56:00,North,Hardware,Critical,Resolved,Agent 19,Employee,1.9,1
+TKT-00410,2025-09-18 01:36:00,2025-09-18 05:12:00,East,Access,Low,Resolved,Agent 02,Faculty,3.6,4
+TKT-00411,2025-03-05 17:33:00,,Central,Access,Low,Open,Agent 15,Student,,
+TKT-00412,2025-09-12 00:02:00,2025-09-12 04:56:00,East,Other,Medium,Closed,Agent 20,Employee,4.9,5
+TKT-00413,2025-09-23 03:51:00,2025-09-23 08:45:00,West,Hardware,Medium,Resolved,Agent 01,Employee,4.9,4
+TKT-00414,2025-10-05 09:15:00,,East,Hardware,Low,Pending,Agent 11,Contractor,,
+TKT-00415,2025-04-24 22:48:00,2025-04-25 04:24:00,Central,Access,Critical,Resolved,Agent 05,Employee,5.6,5
+TKT-00416,2025-02-04 15:21:00,2025-02-06 20:21:00,West,Access,High,Closed,Agent 03,Contractor,53.0,2
+TKT-00417,2025-01-28 07:50:00,,South,Email,High,In Progress,Agent 04,Employee,,
+TKT-00418,2025-10-15 19:58:00,2025-10-16 01:04:00,West,Software,High,Closed,Agent 03,Faculty,5.1,2
+TKT-00419,2025-02-06 12:09:00,2025-02-06 15:15:00,South,Hardware,Critical,Resolved,Agent 08,Contractor,3.1,3
+TKT-00420,2025-09-18 22:47:00,2025-09-19 17:29:00,South,Hardware,Medium,Resolved,Agent 07,Student,18.7,1
+TKT-00421,2025-12-21 12:33:00,2025-12-21 14:57:00,South,Software,Medium,Resolved,Agent 17,Student,2.4,3
+TKT-00422,2025-03-13 01:00:00,2025-03-13 03:48:00,North,Access,Low,Resolved,Agent 10,Employee,2.8,5
+TKT-00423,2025-10-06 08:57:00,2025-10-06 19:33:00,North,Hardware,Critical,Closed,Agent 13,Faculty,10.6,5
+TKT-00424,2025-03-07 11:24:00,,East,Software,Low,In Progress,Agent 10,Employee,,
+TKT-00425,2025-01-13 06:06:00,2025-01-13 21:54:00,North,Software,High,Closed,Agent 03,Student,15.8,3
+TKT-00426,2025-05-09 14:43:00,2025-05-10 01:07:00,North,Network,Medium,Closed,Agent 20,Contractor,10.4,3
+TKT-00427,2025-02-18 00:08:00,,Central,Software,Medium,Pending,Agent 02,Faculty,,
+TKT-00428,2025-05-03 01:55:00,2025-05-03 19:31:00,North,Hardware,Medium,Resolved,Agent 11,Faculty,17.6,4
+TKT-00429,2025-08-14 10:17:00,2025-08-14 21:59:00,North,Hardware,High,Resolved,Agent 02,Contractor,11.7,3
+TKT-00430,2025-10-19 16:08:00,2025-10-20 12:56:00,Central,Network,High,Resolved,Agent 12,Employee,20.8,1
+TKT-00431,2025-12-11 11:16:00,2025-12-11 18:46:00,North,Hardware,Medium,Resolved,Agent 08,Contractor,7.5,2
+TKT-00432,2025-11-26 12:11:00,2025-11-26 21:35:00,South,Email,Low,Resolved,Agent 17,Contractor,9.4,1
+TKT-00433,2025-08-04 21:46:00,2025-08-05 16:22:00,Central,Software,Low,Resolved,Agent 01,Student,18.6,2
+TKT-00434,2025-07-26 13:56:00,2025-07-26 19:08:00,East,Access,High,Resolved,Agent 18,Faculty,5.2,1
+TKT-00435,2025-04-25 16:19:00,2025-04-26 06:43:00,South,Access,High,Resolved,Agent 09,Contractor,14.4,5
+TKT-00436,2025-01-05 03:21:00,,East,Software,Low,Open,Agent 11,Student,,
+TKT-00437,2025-04-19 22:01:00,2025-04-20 06:43:00,South,Email,Critical,Closed,Agent 20,Faculty,8.7,5
+TKT-00438,2025-12-11 12:26:00,,South,Software,Low,In Progress,Agent 20,Faculty,,
+TKT-00439,2025-01-11 05:44:00,2025-01-11 16:44:00,North,Other,Low,Resolved,Agent 14,Faculty,11.0,5
+TKT-00440,2025-06-10 12:29:00,2025-06-10 22:23:00,Central,Email,High,Closed,Agent 15,Employee,9.9,4
+TKT-00441,2025-08-29 23:08:00,2025-08-30 01:08:00,West,Network,Low,Resolved,Agent 05,Faculty,2.0,1
+TKT-00442,2025-01-24 20:16:00,2025-01-25 07:22:00,Central,Software,High,Resolved,Agent 14,Employee,11.1,5
+TKT-00443,2025-11-17 16:55:00,2025-11-17 22:43:00,Central,Email,Medium,Closed,Agent 20,Contractor,5.8,2
+TKT-00444,2025-06-11 07:26:00,2025-06-11 21:08:00,North,Network,Medium,Resolved,Agent 03,Contractor,13.7,1
+TKT-00445,2025-05-03 00:40:00,,North,Access,Medium,Open,Agent 14,Contractor,,
+TKT-00446,2025-07-24 15:00:00,,South,Hardware,Critical,In Progress,Agent 19,Employee,,
+TKT-00447,2025-11-26 00:01:00,,South,Email,Medium,In Progress,Agent 01,Student,,
+TKT-00448,2025-04-16 17:45:00,2025-04-16 19:33:00,East,Email,Medium,Resolved,Agent 07,Faculty,1.8,3
+TKT-00449,2025-10-17 13:28:00,,East,Network,Medium,Open,Agent 09,Contractor,,
+TKT-00450,2025-03-05 22:17:00,,East,Network,High,Open,Agent 19,Faculty,,
+TKT-00451,2025-07-19 16:11:00,2025-07-20 01:35:00,West,Access,High,Resolved,Agent 11,Faculty,9.4,2
+TKT-00452,2025-02-17 13:48:00,2025-02-18 00:30:00,East,Access,High,Resolved,Agent 18,Student,10.7,1
+TKT-00453,2025-08-12 15:58:00,,West,Network,Medium,Open,Agent 13,Faculty,,
+TKT-00454,2025-06-19 06:31:00,,Central,Access,Critical,Pending,Agent 09,Contractor,,
+TKT-00455,2025-11-22 18:54:00,,West,Hardware,Medium,In Progress,Agent 11,Faculty,,
+TKT-00456,2025-08-11 20:50:00,2025-08-12 17:08:00,North,Software,Medium,Resolved,Agent 08,Contractor,20.3,5
+TKT-00457,2025-06-26 11:02:00,2025-06-27 03:02:00,West,Hardware,Medium,Resolved,Agent 15,Faculty,16.0,3
+TKT-00458,2025-10-24 03:13:00,,South,Email,Medium,Open,Agent 09,Employee,,
+TKT-00459,2025-02-19 07:39:00,2025-02-19 08:27:00,East,Network,Critical,Resolved,Agent 13,Faculty,0.8,2
+TKT-00460,2025-05-06 03:31:00,2025-05-06 04:31:00,East,Software,High,Closed,Agent 19,Faculty,1.0,4
+TKT-00461,2025-08-09 12:04:00,,Central,Software,Critical,Open,Agent 16,Contractor,,
+TKT-00462,2025-01-06 11:33:00,2025-01-06 14:51:00,Central,Software,High,Resolved,Agent 06,Student,3.3,3
+TKT-00463,2025-05-22 03:49:00,2025-05-22 18:31:00,North,Software,High,Resolved,Agent 16,Faculty,14.7,4
+TKT-00464,2025-05-26 21:53:00,,Central,Software,Medium,In Progress,Agent 08,Student,,
+TKT-00465,2025-06-12 19:03:00,2025-06-13 14:57:00,South,Email,Low,Resolved,Agent 15,Contractor,19.9,2
+TKT-00466,2025-12-14 05:26:00,2025-12-14 10:44:00,Central,Software,Low,Closed,Agent 05,Faculty,5.3,1
+TKT-00467,2025-04-01 05:36:00,2025-04-01 07:48:00,North,Software,High,Resolved,Agent 19,Faculty,2.2,3
+TKT-00468,2025-09-11 10:21:00,,East,Hardware,Medium,Pending,Agent 13,Employee,,
+TKT-00469,2025-04-12 17:27:00,2025-04-13 06:27:00,West,Email,High,Closed,Agent 18,Employee,13.0,1
+TKT-00470,2025-03-16 02:45:00,2025-03-16 06:09:00,Central,Network,Medium,Closed,Agent 02,Employee,3.4,2
+TKT-00471,2025-10-21 12:32:00,,West,Software,Low,Open,Agent 04,Student,,
+TKT-00472,2025-01-19 16:45:00,2025-01-20 08:45:00,East,Software,Medium,Resolved,Agent 18,Contractor,16.0,2
+TKT-00473,2025-07-17 04:45:00,2025-07-17 14:09:00,South,Hardware,Low,Resolved,Agent 05,Employee,9.4,5
+TKT-00474,2025-11-28 11:53:00,2025-11-28 22:11:00,South,Access,Medium,Resolved,Agent 05,Employee,10.3,3
+TKT-00475,2025-11-19 08:50:00,,West,Software,Medium,In Progress,Agent 16,Contractor,,
+TKT-00476,2025-05-17 07:55:00,,East,Software,Low,In Progress,Agent 01,Employee,,
+TKT-00477,2025-12-28 10:43:00,2025-12-28 13:25:00,East,Software,Low,Resolved,Agent 08,Student,2.7,4
+TKT-00478,2025-01-15 05:36:00,,Central,Hardware,Medium,In Progress,Agent 09,Student,,
+TKT-00479,2025-04-20 14:02:00,,North,Hardware,Medium,Open,Agent 05,Student,,
+TKT-00480,2025-07-29 23:41:00,2025-07-30 05:29:00,South,Hardware,Low,Resolved,Agent 14,Faculty,5.8,5
+TKT-00481,2025-03-09 18:57:00,,Central,Access,High,Open,Agent 08,Faculty,,
+TKT-00482,2025-05-30 19:48:00,2025-05-30 22:48:00,Central,Network,High,Closed,Agent 15,Contractor,3.0,4
+TKT-00483,2025-10-19 20:57:00,,East,Software,High,In Progress,Agent 19,Employee,,
+TKT-00484,2025-11-28 10:34:00,,South,Network,Low,Pending,Agent 06,Student,,
+TKT-00485,2025-09-22 23:47:00,2025-09-23 07:53:00,North,Network,Medium,Resolved,Agent 18,Employee,8.1,4
+TKT-00486,2025-03-16 06:51:00,2025-03-16 15:21:00,Central,Software,Medium,Resolved,Agent 04,Contractor,8.5,4
+TKT-00487,2025-06-19 08:20:00,,South,Software,Medium,Pending,Agent 04,Employee,,
+TKT-00488,2025-12-27 11:19:00,2025-12-27 21:37:00,East,Hardware,Medium,Resolved,Agent 16,Employee,10.3,4
+TKT-00489,2025-04-17 15:39:00,,Central,Other,High,Open,Agent 10,Contractor,,
+TKT-00490,2025-05-10 11:29:00,,West,Hardware,High,Pending,Agent 14,Employee,,
+TKT-00491,2025-06-29 20:16:00,,Central,Software,Medium,Pending,Agent 04,Contractor,,
+TKT-00492,2025-07-12 03:55:00,2025-07-12 12:01:00,South,Access,Medium,Resolved,Agent 03,Faculty,8.1,1
+TKT-00493,2025-08-27 13:38:00,2025-08-27 18:38:00,North,Email,Medium,Resolved,Agent 01,Faculty,5.0,1
+TKT-00494,2025-04-10 00:03:00,,North,Access,Medium,Pending,Agent 06,Contractor,,
+TKT-00495,2025-12-08 13:50:00,2025-12-09 01:44:00,North,Network,Low,Resolved,Agent 02,Student,11.9,1
+TKT-00496,2025-09-08 19:50:00,2025-09-09 21:44:00,East,Access,Medium,Closed,Agent 01,Student,25.9,2
+TKT-00497,2025-02-17 07:48:00,2025-02-17 15:06:00,Central,Network,Medium,Closed,Agent 06,Student,7.3,1
+TKT-00498,2025-06-10 17:41:00,2025-06-11 01:47:00,South,Hardware,High,Resolved,Agent 14,Employee,8.1,4
+TKT-00499,2025-01-16 23:53:00,2025-01-17 06:41:00,East,Access,High,Resolved,Agent 11,Student,6.8,5
+TKT-00500,2025-05-14 20:23:00,,North,Network,Medium,Open,Agent 09,Faculty,,
+TKT-00501,2025-09-15 10:04:00,,North,Network,Low,In Progress,Agent 07,Employee,,
+TKT-00502,2025-12-13 13:19:00,2025-12-13 14:49:00,West,Network,Medium,Closed,Agent 10,Employee,1.5,1
+TKT-00503,2025-10-26 02:34:00,,Central,Software,Low,Pending,Agent 03,Employee,,
+TKT-00504,2025-10-25 10:21:00,2025-10-25 18:51:00,West,Email,High,Resolved,Agent 02,Contractor,8.5,5
+TKT-00505,2025-12-06 10:15:00,2025-12-07 05:03:00,West,Hardware,High,Closed,Agent 11,Faculty,18.8,2
+TKT-00506,2025-01-14 09:52:00,,North,Software,Low,Open,Agent 16,Faculty,,
+TKT-00507,2025-03-27 12:06:00,,South,Access,High,Open,Agent 11,Faculty,,
+TKT-00508,2025-09-10 19:09:00,2025-09-11 03:27:00,East,Network,High,Resolved,Agent 09,Faculty,8.3,5
+TKT-00509,2025-07-18 09:39:00,,North,Network,Medium,Open,Agent 07,Student,,
+TKT-00510,2025-12-03 01:12:00,,North,Network,Medium,Open,Agent 03,Employee,,
+TKT-00511,2025-11-29 15:31:00,2025-11-30 01:55:00,West,Network,Medium,Resolved,Agent 10,Student,10.4,4
+TKT-00512,2025-05-28 11:47:00,2025-05-28 14:35:00,North,Hardware,Low,Resolved,Agent 05,Contractor,2.8,2
+TKT-00513,2025-03-18 17:05:00,2025-03-19 08:59:00,South,Email,Medium,Resolved,Agent 20,Employee,15.9,1
+TKT-00514,2025-01-17 14:12:00,2025-01-18 04:36:00,Central,Other,Low,Resolved,Agent 03,Faculty,14.4,5
+TKT-00515,2025-04-10 22:20:00,2025-04-11 10:32:00,North,Hardware,Medium,Resolved,Agent 09,Faculty,12.2,1
+TKT-00516,2025-12-28 12:43:00,2025-12-28 22:49:00,North,Hardware,Medium,Resolved,Agent 20,Faculty,10.1,2
+TKT-00517,2025-02-01 14:26:00,2025-02-02 05:32:00,South,Network,Medium,Resolved,Agent 02,Employee,15.1,5
+TKT-00518,2025-06-21 23:52:00,2025-06-22 02:10:00,Central,Software,Low,Resolved,Agent 14,Employee,2.3,5
+TKT-00519,2025-06-15 17:20:00,2025-06-17 09:44:00,Central,Software,High,Resolved,Agent 18,Faculty,40.4,1
+TKT-00520,2025-01-25 11:47:00,2025-01-26 00:41:00,North,Hardware,Medium,Resolved,Agent 12,Employee,12.9,3
+TKT-00521,2025-07-26 06:32:00,2025-07-26 09:08:00,South,Software,Medium,Resolved,Agent 15,Student,2.6,2
+TKT-00522,2025-06-04 21:43:00,,West,Other,High,In Progress,Agent 13,Student,,
+TKT-00523,2025-08-25 21:23:00,2025-08-26 02:11:00,East,Software,High,Closed,Agent 17,Contractor,4.8,3
+TKT-00524,2025-05-19 01:49:00,2025-05-20 17:25:00,West,Network,High,Resolved,Agent 19,Faculty,39.6,2
+TKT-00525,2025-05-05 06:20:00,,South,Access,Critical,In Progress,Agent 04,Faculty,,
+TKT-00526,2025-06-29 10:39:00,,Central,Email,Medium,Pending,Agent 03,Student,,
+TKT-00527,2025-06-04 19:29:00,2025-06-04 21:41:00,Central,Access,Low,Closed,Agent 14,Student,2.2,4
+TKT-00528,2025-09-11 19:54:00,2025-09-12 12:30:00,West,Software,Medium,Closed,Agent 09,Contractor,16.6,3
+TKT-00529,2025-06-09 15:26:00,2025-06-10 04:44:00,East,Hardware,Medium,Resolved,Agent 03,Student,13.3,3
+TKT-00530,2025-07-17 21:55:00,2025-07-18 17:01:00,West,Network,Medium,Resolved,Agent 04,Faculty,19.1,5
+TKT-00531,2025-06-09 04:09:00,2025-06-10 04:33:00,South,Software,Medium,Closed,Agent 09,Student,24.4,3
+TKT-00532,2025-08-29 10:33:00,2025-08-30 15:03:00,Central,Software,High,Resolved,Agent 15,Student,28.5,3
+TKT-00533,2025-04-25 07:37:00,,Central,Email,Medium,In Progress,Agent 07,Student,,
+TKT-00534,2025-11-13 14:21:00,,Central,Software,Medium,Pending,Agent 11,Contractor,,
+TKT-00535,2025-08-06 21:24:00,2025-08-07 12:06:00,South,Other,Low,Closed,Agent 11,Contractor,14.7,4
+TKT-00536,2025-09-24 18:37:00,2025-09-25 04:07:00,South,Software,Medium,Closed,Agent 01,Contractor,9.5,4
+TKT-00537,2025-03-04 19:38:00,2025-03-05 13:26:00,South,Network,Low,Resolved,Agent 02,Employee,17.8,1
+TKT-00538,2025-09-09 18:26:00,2025-09-10 10:20:00,South,Software,Medium,Closed,Agent 09,Employee,15.9,1
+TKT-00539,2025-05-30 21:02:00,2025-05-31 10:08:00,North,Network,Medium,Closed,Agent 07,Student,13.1,1
+TKT-00540,2025-08-22 00:14:00,2025-08-22 03:32:00,West,Hardware,Medium,Closed,Agent 10,Student,3.3,5
+TKT-00541,2025-04-03 07:42:00,,West,Network,Medium,Pending,Agent 19,Faculty,,
+TKT-00542,2025-09-05 21:11:00,2025-09-06 03:59:00,West,Hardware,High,Closed,Agent 14,Employee,6.8,5
+TKT-00543,2025-02-18 04:04:00,,Central,Network,Low,In Progress,Agent 12,Faculty,,
+TKT-00544,2025-11-02 21:16:00,,West,Network,Low,Open,Agent 04,Contractor,,
+TKT-00545,2025-02-07 16:12:00,2025-02-08 02:06:00,North,Email,Low,Closed,Agent 15,Faculty,9.9,1
+TKT-00546,2025-07-16 10:44:00,2025-07-17 05:26:00,South,Access,Medium,Resolved,Agent 02,Employee,18.7,1
+TKT-00547,2025-09-05 08:04:00,2025-09-06 03:10:00,South,Other,High,Resolved,Agent 01,Contractor,19.1,2
+TKT-00548,2025-07-26 20:42:00,2025-07-27 00:36:00,West,Hardware,Medium,Resolved,Agent 10,Faculty,3.9,2
+TKT-00549,2025-10-10 16:04:00,,East,Hardware,Medium,Open,Agent 11,Faculty,,
+TKT-00550,2025-08-28 15:46:00,2025-08-29 00:40:00,East,Email,Medium,Closed,Agent 15,Student,8.9,1
+TKT-00551,2025-12-23 04:36:00,2025-12-23 17:12:00,Central,Software,Low,Resolved,Agent 14,Employee,12.6,5
+TKT-00552,2025-01-12 13:27:00,,West,Other,Medium,Pending,Agent 18,Student,,
+TKT-00553,2025-04-14 12:49:00,2025-04-15 03:43:00,East,Access,Medium,Resolved,Agent 17,Faculty,14.9,5
+TKT-00554,2025-06-22 11:07:00,2025-06-22 23:31:00,Central,Email,Medium,Resolved,Agent 18,Student,12.4,3
+TKT-00555,2025-09-13 23:00:00,2025-09-14 11:54:00,North,Software,Medium,Resolved,Agent 18,Contractor,12.9,2
+TKT-00556,2025-07-31 23:54:00,2025-08-01 22:18:00,West,Hardware,Low,Resolved,Agent 09,Student,22.4,2
+TKT-00557,2025-06-12 04:35:00,2025-06-13 15:29:00,South,Network,High,Resolved,Agent 15,Faculty,34.9,1
+TKT-00558,2025-03-16 03:23:00,2025-03-16 10:05:00,East,Software,Critical,Closed,Agent 05,Student,6.7,4
+TKT-00559,2025-10-27 06:00:00,,North,Network,Critical,In Progress,Agent 18,Contractor,,
+TKT-00560,2025-05-25 14:49:00,2025-05-26 03:55:00,Central,Network,Medium,Resolved,Agent 05,Employee,13.1,4
+TKT-00561,2025-05-18 20:13:00,2025-05-19 09:31:00,Central,Hardware,Critical,Resolved,Agent 14,Employee,13.3,2
+TKT-00562,2025-01-07 22:01:00,2025-01-08 01:37:00,North,Network,High,Resolved,Agent 03,Faculty,3.6,4
+TKT-00563,2025-05-06 22:59:00,,West,Email,Medium,Open,Agent 12,Employee,,
+TKT-00564,2025-12-31 01:41:00,,West,Hardware,High,In Progress,Agent 18,Contractor,,
+TKT-00565,2025-07-08 07:41:00,2025-07-08 19:41:00,East,Access,Medium,Closed,Agent 20,Faculty,12.0,3
+TKT-00566,2025-02-13 09:28:00,2025-02-14 06:22:00,North,Network,Low,Resolved,Agent 06,Employee,20.9,1
+TKT-00567,2025-12-10 14:12:00,,North,Access,Low,Open,Agent 05,Employee,,
+TKT-00568,2025-12-16 12:46:00,,South,Software,Medium,Open,Agent 11,Contractor,,
+TKT-00569,2025-07-03 07:30:00,2025-07-03 16:18:00,North,Access,Medium,Resolved,Agent 05,Faculty,8.8,1
+TKT-00570,2025-05-12 13:26:00,2025-05-12 19:02:00,Central,Software,High,Resolved,Agent 16,Faculty,5.6,1
+TKT-00571,2025-08-06 06:46:00,2025-08-06 12:04:00,East,Network,Critical,Resolved,Agent 10,Student,5.3,4
+TKT-00572,2025-01-20 17:44:00,,Central,Hardware,Medium,In Progress,Agent 11,Contractor,,
+TKT-00573,2025-01-06 06:00:00,2025-01-08 10:48:00,East,Network,Medium,Resolved,Agent 13,Student,52.8,2
+TKT-00574,2025-07-18 04:34:00,2025-07-18 18:10:00,North,Software,Low,Resolved,Agent 03,Student,13.6,4
+TKT-00575,2025-07-30 00:34:00,2025-07-30 11:28:00,South,Email,Medium,Resolved,Agent 07,Employee,10.9,5
+TKT-00576,2025-09-04 21:33:00,2025-09-05 03:45:00,North,Network,Medium,Closed,Agent 03,Contractor,6.2,3
+TKT-00577,2025-12-22 14:39:00,2025-12-22 17:09:00,West,Access,Medium,Resolved,Agent 03,Faculty,2.5,5
+TKT-00578,2025-09-24 10:39:00,2025-09-24 17:27:00,East,Software,Critical,Resolved,Agent 08,Faculty,6.8,5
+TKT-00579,2025-12-29 21:14:00,2025-12-29 23:26:00,North,Email,Medium,Closed,Agent 01,Student,2.2,3
+TKT-00580,2025-11-25 05:38:00,2025-11-25 12:20:00,Central,Other,Medium,Closed,Agent 08,Contractor,6.7,4
+TKT-00581,2025-04-13 07:46:00,2025-04-13 22:40:00,Central,Hardware,Medium,Closed,Agent 11,Faculty,14.9,1
+TKT-00582,2025-01-03 06:00:00,,South,Network,Medium,Open,Agent 02,Contractor,,
+TKT-00583,2025-06-12 00:40:00,2025-06-12 07:22:00,East,Network,Medium,Resolved,Agent 18,Employee,6.7,2
+TKT-00584,2025-10-04 02:19:00,,Central,Network,Medium,Open,Agent 03,Faculty,,
+TKT-00585,2025-02-11 05:18:00,,Central,Network,Medium,In Progress,Agent 05,Faculty,,
+TKT-00586,2025-01-31 13:24:00,,North,Email,High,In Progress,Agent 12,Employee,,
+TKT-00587,2025-09-22 23:40:00,,West,Software,Medium,In Progress,Agent 07,Faculty,,
+TKT-00588,2025-08-27 20:28:00,,East,Network,Low,In Progress,Agent 18,Faculty,,
+TKT-00589,2025-02-21 02:21:00,,West,Hardware,Low,Pending,Agent 10,Employee,,
+TKT-00590,2025-05-10 12:16:00,,East,Other,Medium,In Progress,Agent 06,Employee,,
+TKT-00591,2025-01-26 11:40:00,2025-01-26 19:40:00,North,Hardware,High,Resolved,Agent 15,Student,8.0,1
+TKT-00592,2025-05-15 16:38:00,,Central,Software,Medium,Open,Agent 02,Employee,,
+TKT-00593,2025-07-25 15:58:00,2025-07-26 06:10:00,West,Hardware,Medium,Closed,Agent 17,Employee,14.2,4
+TKT-00594,2025-05-13 10:50:00,2025-05-13 16:26:00,Central,Software,High,Resolved,Agent 10,Faculty,5.6,4
+TKT-00595,2025-12-12 20:44:00,2025-12-13 09:56:00,Central,Access,High,Closed,Agent 04,Contractor,13.2,5
+TKT-00596,2025-03-27 20:29:00,2025-03-28 00:59:00,North,Access,Medium,Resolved,Agent 20,Contractor,4.5,2
+TKT-00597,2025-01-05 09:27:00,2025-01-05 13:03:00,West,Other,Critical,Closed,Agent 19,Contractor,3.6,5
+TKT-00598,2025-03-21 17:06:00,2025-03-21 21:30:00,North,Other,High,Resolved,Agent 14,Faculty,4.4,2
+TKT-00599,2025-08-01 03:28:00,2025-08-01 20:22:00,East,Network,Medium,Resolved,Agent 19,Contractor,16.9,3
+TKT-00600,2025-02-09 15:37:00,2025-02-10 01:55:00,North,Email,Medium,Resolved,Agent 06,Faculty,10.3,2
+TKT-00601,2025-07-14 06:42:00,,West,Hardware,Medium,In Progress,Agent 04,Employee,,
+TKT-00602,2025-12-24 05:32:00,2025-12-24 17:38:00,South,Hardware,Medium,Resolved,Agent 14,Contractor,12.1,1
+TKT-00603,2025-03-20 18:18:00,,East,Network,High,Open,Agent 03,Faculty,,
+TKT-00604,2025-02-15 15:25:00,2025-02-15 21:01:00,Central,Email,High,Resolved,Agent 12,Contractor,5.6,5
+TKT-00605,2025-05-29 10:09:00,,North,Network,Medium,Open,Agent 19,Student,,
+TKT-00606,2025-05-23 20:41:00,2025-05-24 04:47:00,South,Hardware,Medium,Resolved,Agent 14,Employee,8.1,1
+TKT-00607,2025-02-10 09:07:00,,Central,Hardware,High,Pending,Agent 01,Student,,
+TKT-00608,2025-10-05 08:44:00,2025-10-06 04:14:00,South,Other,Medium,Resolved,Agent 10,Employee,19.5,3
+TKT-00609,2025-09-24 05:25:00,,West,Email,Medium,In Progress,Agent 09,Student,,
+TKT-00610,2025-03-03 11:14:00,2025-03-03 12:14:00,East,Email,Critical,Resolved,Agent 06,Employee,1.0,5
+TKT-00611,2025-04-19 19:05:00,2025-04-20 11:29:00,East,Software,Low,Resolved,Agent 16,Student,16.4,5
+TKT-00612,2025-06-10 13:03:00,2025-06-10 22:21:00,North,Software,Medium,Closed,Agent 04,Faculty,9.3,4
+TKT-00613,2025-04-08 23:36:00,,South,Hardware,Medium,Open,Agent 06,Employee,,
+TKT-00614,2025-08-09 18:24:00,2025-08-09 20:42:00,West,Software,Critical,Resolved,Agent 05,Contractor,2.3,4
+TKT-00615,2025-03-10 01:20:00,2025-03-10 14:08:00,North,Access,Medium,Resolved,Agent 12,Employee,12.8,2
+TKT-00616,2025-01-14 12:26:00,2025-01-15 00:38:00,Central,Network,High,Resolved,Agent 04,Employee,12.2,3
+TKT-00617,2025-10-25 22:12:00,2025-10-26 07:54:00,East,Software,Critical,Resolved,Agent 18,Faculty,9.7,3
+TKT-00618,2025-12-03 19:30:00,2025-12-04 14:24:00,North,Network,Medium,Closed,Agent 12,Employee,18.9,4
+TKT-00619,2025-04-05 09:38:00,2025-04-05 13:56:00,North,Network,Low,Resolved,Agent 16,Student,4.3,4
+TKT-00620,2025-08-28 13:18:00,2025-08-29 06:06:00,South,Other,Critical,Closed,Agent 20,Faculty,16.8,4
+TKT-00621,2025-05-08 03:08:00,2025-05-09 02:02:00,West,Network,Low,Resolved,Agent 05,Employee,22.9,5
+TKT-00622,2025-03-10 10:28:00,2025-03-10 16:10:00,North,Email,High,Resolved,Agent 05,Student,5.7,5
+TKT-00623,2025-12-20 17:04:00,2025-12-21 04:52:00,East,Network,Medium,Closed,Agent 18,Faculty,11.8,2
+TKT-00624,2025-12-10 15:25:00,2025-12-10 22:01:00,Central,Hardware,Medium,Closed,Agent 11,Student,6.6,2
+TKT-00625,2025-06-22 15:22:00,2025-06-23 05:40:00,West,Software,Medium,Resolved,Agent 16,Contractor,14.3,1
+TKT-00626,2025-08-05 02:17:00,2025-08-05 14:17:00,West,Access,High,Resolved,Agent 17,Contractor,12.0,1
+TKT-00627,2025-10-28 03:00:00,2025-10-28 10:36:00,Central,Software,Medium,Resolved,Agent 12,Employee,7.6,1
+TKT-00628,2025-08-28 10:08:00,,North,Email,Medium,In Progress,Agent 17,Student,,
+TKT-00629,2025-02-15 20:05:00,2025-02-16 04:59:00,West,Other,Medium,Closed,Agent 01,Employee,8.9,5
+TKT-00630,2025-04-14 06:56:00,2025-04-14 08:38:00,West,Access,Low,Resolved,Agent 19,Faculty,1.7,2
+TKT-00631,2025-06-08 12:14:00,2025-06-08 16:20:00,South,Access,Medium,Closed,Agent 12,Student,4.1,2
+TKT-00632,2025-11-21 08:35:00,2025-11-21 12:41:00,North,Network,Medium,Resolved,Agent 17,Employee,4.1,1
+TKT-00633,2025-09-11 20:23:00,2025-09-12 04:29:00,East,Other,Medium,Resolved,Agent 09,Employee,8.1,3
+TKT-00634,2025-01-21 05:59:00,2025-01-21 10:41:00,East,Email,High,Closed,Agent 18,Contractor,4.7,1
+TKT-00635,2025-09-17 23:34:00,,East,Email,Low,In Progress,Agent 05,Contractor,,
+TKT-00636,2025-02-14 05:27:00,2025-02-14 14:57:00,North,Software,Critical,Resolved,Agent 17,Employee,9.5,3
+TKT-00637,2025-12-28 09:39:00,2025-12-28 16:21:00,North,Software,High,Resolved,Agent 14,Student,6.7,2
+TKT-00638,2025-09-19 08:17:00,,South,Access,Medium,In Progress,Agent 06,Student,,
+TKT-00639,2025-08-19 15:09:00,2025-08-19 17:51:00,East,Software,High,Closed,Agent 04,Employee,2.7,3
+TKT-00640,2025-08-18 23:56:00,,East,Email,Medium,In Progress,Agent 17,Faculty,,
+TKT-00641,2025-08-28 16:34:00,,South,Access,Medium,Pending,Agent 13,Employee,,
+TKT-00642,2025-12-09 05:25:00,,Central,Software,Medium,In Progress,Agent 05,Employee,,
+TKT-00643,2025-09-14 03:03:00,2025-09-14 20:33:00,East,Software,Medium,Resolved,Agent 12,Employee,17.5,4
+TKT-00644,2025-08-15 13:37:00,,Central,Hardware,Medium,Open,Agent 12,Student,,
+TKT-00645,2025-05-31 01:27:00,,North,Software,High,Open,Agent 19,Contractor,,
+TKT-00646,2025-03-23 15:18:00,2025-03-23 19:48:00,West,Hardware,Medium,Resolved,Agent 13,Student,4.5,1
+TKT-00647,2025-06-15 00:20:00,2025-06-15 04:14:00,Central,Access,Medium,Closed,Agent 20,Student,3.9,5
+TKT-00648,2025-05-09 13:36:00,,West,Software,High,In Progress,Agent 04,Contractor,,
+TKT-00649,2025-01-17 15:26:00,,Central,Email,High,In Progress,Agent 09,Employee,,
+TKT-00650,2025-03-27 14:31:00,2025-03-27 23:37:00,North,Software,High,Resolved,Agent 06,Student,9.1,4
+TKT-00651,2025-12-17 10:35:00,2025-12-17 21:41:00,Central,Email,High,Closed,Agent 16,Student,11.1,3
+TKT-00652,2025-04-28 17:35:00,,North,Hardware,Low,Open,Agent 01,Contractor,,
+TKT-00653,2025-07-11 07:36:00,2025-07-11 19:30:00,East,Software,High,Resolved,Agent 18,Employee,11.9,1
+TKT-00654,2025-03-05 07:33:00,2025-03-05 19:15:00,South,Software,Critical,Resolved,Agent 13,Contractor,11.7,5
+TKT-00655,2025-03-24 21:25:00,,East,Network,Low,Open,Agent 06,Employee,,
+TKT-00656,2025-07-20 16:32:00,2025-07-20 22:56:00,West,Network,Low,Resolved,Agent 04,Employee,6.4,5
+TKT-00657,2025-04-14 12:58:00,2025-04-15 06:16:00,West,Software,Medium,Closed,Agent 05,Student,17.3,5
+TKT-00658,2025-07-04 14:59:00,2025-07-05 05:53:00,North,Software,Medium,Resolved,Agent 07,Student,14.9,3
+TKT-00659,2025-06-08 10:21:00,,North,Other,Medium,In Progress,Agent 20,Student,,
+TKT-00660,2025-10-01 22:49:00,2025-10-02 17:43:00,South,Software,High,Resolved,Agent 01,Faculty,18.9,1
+TKT-00661,2025-09-09 21:38:00,2025-09-10 08:50:00,Central,Email,High,Closed,Agent 06,Faculty,11.2,5
+TKT-00662,2025-03-21 10:51:00,,North,Software,Medium,Open,Agent 07,Employee,,
+TKT-00663,2025-06-04 14:45:00,,West,Other,Low,Pending,Agent 04,Faculty,,
+TKT-00664,2025-10-24 18:56:00,2025-10-25 02:38:00,North,Network,Medium,Resolved,Agent 16,Faculty,7.7,3
+TKT-00665,2025-01-16 15:26:00,,North,Software,Critical,Pending,Agent 06,Contractor,,
+TKT-00666,2025-03-05 15:13:00,2025-03-05 22:13:00,East,Network,High,Closed,Agent 02,Student,7.0,5
+TKT-00667,2025-09-18 14:02:00,2025-09-18 16:08:00,East,Software,Critical,Resolved,Agent 16,Student,2.1,3
+TKT-00668,2025-11-23 18:16:00,2025-11-24 16:16:00,West,Access,Low,Resolved,Agent 05,Student,22.0,2
+TKT-00669,2025-07-12 14:18:00,,East,Software,Critical,Pending,Agent 11,Employee,,
+TKT-00670,2025-11-13 09:36:00,,West,Access,Medium,In Progress,Agent 05,Employee,,
+TKT-00671,2025-11-18 07:38:00,2025-11-18 18:26:00,West,Network,High,Resolved,Agent 05,Employee,10.8,4
+TKT-00672,2025-01-02 00:30:00,2025-01-02 04:24:00,East,Network,High,Resolved,Agent 01,Employee,3.9,5
+TKT-00673,2025-05-01 00:43:00,2025-05-01 06:19:00,East,Email,Medium,Closed,Agent 04,Faculty,5.6,1
+TKT-00674,2025-11-18 02:58:00,,South,Network,Medium,In Progress,Agent 11,Contractor,,
+TKT-00675,2025-04-04 16:10:00,2025-04-05 00:22:00,West,Hardware,Medium,Resolved,Agent 01,Employee,8.2,1
+TKT-00676,2025-09-29 01:53:00,,East,Software,Critical,Open,Agent 07,Student,,
+TKT-00677,2025-07-30 10:14:00,2025-08-01 00:32:00,South,Hardware,Medium,Resolved,Agent 18,Employee,38.3,3
+TKT-00678,2025-02-07 10:28:00,2025-02-08 04:16:00,South,Network,Low,Resolved,Agent 04,Employee,17.8,5
+TKT-00679,2025-03-16 09:19:00,2025-03-17 12:43:00,East,Access,Medium,Resolved,Agent 13,Faculty,27.4,2
+TKT-00680,2025-02-20 23:17:00,2025-02-21 08:23:00,Central,Software,Medium,Resolved,Agent 14,Faculty,9.1,1
+TKT-00681,2025-09-12 19:05:00,,East,Hardware,Medium,Open,Agent 09,Contractor,,
+TKT-00682,2025-08-03 21:59:00,2025-08-04 11:29:00,West,Software,Medium,Resolved,Agent 09,Employee,13.5,5
+TKT-00683,2025-11-20 20:22:00,,North,Hardware,Medium,Open,Agent 19,Employee,,
+TKT-00684,2025-06-28 11:57:00,,East,Email,High,Open,Agent 08,Contractor,,
+TKT-00685,2025-10-04 22:34:00,,West,Access,Low,In Progress,Agent 20,Student,,
+TKT-00686,2025-04-21 23:59:00,2025-04-22 04:29:00,North,Software,Low,Resolved,Agent 16,Faculty,4.5,4
+TKT-00687,2025-09-28 07:38:00,,East,Email,High,In Progress,Agent 20,Faculty,,
+TKT-00688,2025-04-13 23:38:00,2025-04-14 01:20:00,South,Software,Low,Closed,Agent 11,Student,1.7,1
+TKT-00689,2025-01-05 08:37:00,2025-01-05 23:37:00,Central,Other,Medium,Resolved,Agent 06,Contractor,15.0,2
+TKT-00690,2025-04-15 15:41:00,,South,Software,Low,Open,Agent 01,Student,,
+TKT-00691,2025-10-06 07:29:00,2025-10-06 15:41:00,North,Access,High,Resolved,Agent 19,Faculty,8.2,2
+TKT-00692,2025-12-03 18:26:00,,South,Software,High,In Progress,Agent 05,Student,,
+TKT-00693,2025-02-28 09:21:00,,South,Email,High,In Progress,Agent 17,Employee,,
+TKT-00694,2025-04-12 20:20:00,2025-04-13 14:32:00,Central,Hardware,High,Closed,Agent 06,Contractor,18.2,4
+TKT-00695,2025-02-16 15:45:00,2025-02-17 04:27:00,South,Email,High,Closed,Agent 06,Contractor,12.7,4
+TKT-00696,2025-08-06 07:25:00,2025-08-06 19:49:00,North,Software,High,Closed,Agent 02,Student,12.4,5
+TKT-00697,2025-06-05 22:14:00,2025-06-06 09:02:00,East,Email,High,Resolved,Agent 17,Employee,10.8,3
+TKT-00698,2025-08-07 01:39:00,,North,Access,Medium,In Progress,Agent 05,Faculty,,
+TKT-00699,2025-10-30 04:13:00,2025-10-30 15:49:00,South,Access,High,Resolved,Agent 05,Employee,11.6,1
+TKT-00700,2025-05-28 10:17:00,,Central,Network,Medium,Pending,Agent 01,Student,,
+TKT-00701,2025-02-13 10:37:00,,East,Software,Medium,In Progress,Agent 02,Employee,,
+TKT-00702,2025-07-08 16:15:00,2025-07-10 00:45:00,South,Software,Low,Closed,Agent 04,Employee,32.5,4
+TKT-00703,2025-03-24 12:49:00,2025-03-25 07:01:00,East,Software,High,Resolved,Agent 04,Student,18.2,1
+TKT-00704,2025-02-16 23:27:00,2025-02-17 04:39:00,North,Software,Medium,Closed,Agent 19,Contractor,5.2,1
+TKT-00705,2025-08-24 22:57:00,2025-08-25 15:21:00,North,Email,Critical,Closed,Agent 08,Student,16.4,3
+TKT-00706,2025-05-15 17:15:00,,North,Email,Medium,Pending,Agent 16,Employee,,
+TKT-00707,2025-01-27 03:22:00,,Central,Email,High,Pending,Agent 10,Student,,
+TKT-00708,2025-03-30 19:24:00,2025-03-31 22:30:00,South,Network,Medium,Resolved,Agent 18,Employee,27.1,5
+TKT-00709,2025-12-07 14:31:00,2025-12-08 10:43:00,North,Hardware,High,Resolved,Agent 02,Employee,20.2,1
+TKT-00710,2025-10-02 17:17:00,2025-10-03 03:53:00,North,Email,High,Resolved,Agent 08,Faculty,10.6,4
+TKT-00711,2025-01-23 14:56:00,2025-01-24 02:56:00,Central,Software,High,Resolved,Agent 05,Faculty,12.0,5
+TKT-00712,2025-10-05 00:05:00,,North,Software,Medium,Open,Agent 06,Contractor,,
+TKT-00713,2025-10-10 21:49:00,2025-10-11 09:49:00,North,Software,High,Resolved,Agent 17,Student,12.0,3
+TKT-00714,2025-11-11 08:15:00,2025-11-11 14:03:00,East,Other,Medium,Resolved,Agent 06,Faculty,5.8,1
+TKT-00715,2025-06-20 15:20:00,2025-06-21 10:14:00,Central,Software,Low,Resolved,Agent 10,Employee,18.9,4
+TKT-00716,2025-07-16 02:28:00,,West,Software,Low,Pending,Agent 04,Student,,
+TKT-00717,2025-03-12 10:08:00,2025-03-12 14:56:00,South,Network,Medium,Resolved,Agent 09,Contractor,4.8,5
+TKT-00718,2025-12-06 07:08:00,2025-12-07 04:20:00,North,Other,High,Resolved,Agent 17,Student,21.2,3
+TKT-00719,2025-11-03 09:45:00,2025-11-03 13:27:00,West,Software,Medium,Resolved,Agent 01,Employee,3.7,3
+TKT-00720,2025-06-08 14:02:00,2025-06-08 22:14:00,East,Software,Critical,Closed,Agent 18,Student,8.2,5
+TKT-00721,2025-01-24 07:21:00,,Central,Hardware,High,Open,Agent 07,Faculty,,
+TKT-00722,2025-05-02 08:40:00,2025-05-02 15:22:00,West,Hardware,Critical,Resolved,Agent 03,Contractor,6.7,2
+TKT-00723,2025-08-13 15:52:00,2025-08-14 05:34:00,North,Software,High,Resolved,Agent 07,Contractor,13.7,5
+TKT-00724,2025-04-29 00:07:00,,West,Other,High,Open,Agent 16,Student,,
+TKT-00725,2025-09-12 13:23:00,,East,Software,High,In Progress,Agent 20,Employee,,
+TKT-00726,2025-07-27 01:17:00,2025-07-27 15:41:00,West,Network,Medium,Resolved,Agent 16,Contractor,14.4,3
+TKT-00727,2025-03-30 15:40:00,2025-03-31 04:22:00,Central,Software,Medium,Resolved,Agent 06,Contractor,12.7,3
+TKT-00728,2025-11-29 12:32:00,2025-11-30 03:38:00,East,Network,Low,Closed,Agent 09,Student,15.1,4
+TKT-00729,2025-10-14 06:55:00,2025-10-14 23:43:00,West,Network,Medium,Resolved,Agent 20,Employee,16.8,4
+TKT-00730,2025-06-11 06:18:00,2025-06-11 22:54:00,Central,Access,Medium,Resolved,Agent 13,Employee,16.6,1
+TKT-00731,2025-08-23 07:14:00,2025-08-23 10:56:00,East,Hardware,Medium,Resolved,Agent 11,Student,3.7,1
+TKT-00732,2025-09-17 11:02:00,,West,Network,Medium,In Progress,Agent 16,Employee,,
+TKT-00733,2025-05-18 06:37:00,2025-05-18 13:43:00,Central,Software,Medium,Resolved,Agent 09,Employee,7.1,3
+TKT-00734,2025-09-25 14:11:00,,South,Software,Medium,Open,Agent 16,Contractor,,
+TKT-00735,2025-02-27 03:46:00,2025-02-27 13:10:00,West,Software,Low,Closed,Agent 20,Faculty,9.4,5
+TKT-00736,2025-04-04 14:53:00,2025-04-05 05:23:00,East,Access,High,Closed,Agent 18,Employee,14.5,3
+TKT-00737,2025-08-16 21:34:00,2025-08-18 01:58:00,North,Network,High,Resolved,Agent 18,Employee,28.4,4
+TKT-00738,2025-08-02 20:25:00,2025-08-03 07:25:00,Central,Hardware,Low,Resolved,Agent 16,Employee,11.0,1
+TKT-00739,2025-03-30 12:32:00,2025-03-31 01:56:00,Central,Access,Medium,Resolved,Agent 12,Employee,13.4,2
+TKT-00740,2025-10-28 01:05:00,2025-10-28 08:29:00,North,Hardware,High,Closed,Agent 09,Contractor,7.4,1
+TKT-00741,2025-08-15 14:32:00,,West,Network,Critical,In Progress,Agent 13,Employee,,
+TKT-00742,2025-05-27 04:30:00,2025-05-27 15:24:00,Central,Other,Low,Resolved,Agent 07,Employee,10.9,4
+TKT-00743,2025-11-21 23:48:00,2025-11-22 13:18:00,East,Email,High,Resolved,Agent 19,Faculty,13.5,5
+TKT-00744,2025-02-19 16:45:00,2025-02-20 01:03:00,Central,Hardware,Critical,Closed,Agent 04,Student,8.3,2
+TKT-00745,2025-09-20 00:38:00,,East,Email,High,In Progress,Agent 02,Employee,,
+TKT-00746,2025-03-08 22:57:00,2025-03-09 03:57:00,West,Other,Critical,Resolved,Agent 08,Employee,5.0,1
+TKT-00747,2025-04-29 14:13:00,2025-04-30 12:01:00,North,Network,Medium,Resolved,Agent 07,Faculty,21.8,2
+TKT-00748,2025-12-07 19:28:00,2025-12-08 05:10:00,West,Software,Medium,Closed,Agent 08,Contractor,9.7,3
+TKT-00749,2025-04-28 05:21:00,,North,Access,Medium,In Progress,Agent 18,Employee,,
+TKT-00750,2025-05-20 23:51:00,2025-05-21 01:57:00,Central,Network,High,Resolved,Agent 20,Contractor,2.1,4
+TKT-00751,2025-10-24 23:27:00,2025-10-25 06:57:00,North,Email,High,Resolved,Agent 03,Faculty,7.5,3
+TKT-00752,2025-08-10 21:31:00,2025-08-11 06:31:00,West,Software,Medium,Closed,Agent 13,Faculty,9.0,2
+TKT-00753,2025-09-23 21:42:00,,Central,Email,Low,In Progress,Agent 11,Contractor,,
+TKT-00754,2025-01-28 15:40:00,,South,Access,Medium,In Progress,Agent 07,Student,,
+TKT-00755,2025-03-15 08:21:00,,East,Software,High,Open,Agent 15,Employee,,
+TKT-00756,2025-03-05 10:21:00,2025-03-05 18:15:00,South,Hardware,High,Resolved,Agent 11,Contractor,7.9,2
+TKT-00757,2025-10-28 07:20:00,,West,Network,Low,Open,Agent 18,Faculty,,
+TKT-00758,2025-11-19 11:04:00,2025-11-20 06:16:00,North,Software,Medium,Resolved,Agent 03,Contractor,19.2,4
+TKT-00759,2025-12-10 21:13:00,,Central,Hardware,High,Pending,Agent 18,Employee,,
+TKT-00760,2025-01-09 23:15:00,2025-01-10 16:03:00,West,Hardware,High,Closed,Agent 11,Student,16.8,4
+TKT-00761,2025-07-28 00:17:00,2025-07-28 03:11:00,West,Access,High,Resolved,Agent 03,Employee,2.9,2
+TKT-00762,2025-03-13 14:38:00,2025-03-13 16:14:00,North,Software,Low,Resolved,Agent 04,Student,1.6,1
+TKT-00763,2025-01-08 17:58:00,,South,Software,Medium,In Progress,Agent 15,Contractor,,
+TKT-00764,2025-05-11 11:22:00,,North,Software,Low,Open,Agent 20,Employee,,
+TKT-00765,2025-02-12 23:50:00,2025-02-13 12:08:00,East,Network,High,Resolved,Agent 03,Contractor,12.3,3
+TKT-00766,2025-07-13 23:03:00,2025-07-15 02:33:00,West,Email,Low,Resolved,Agent 16,Faculty,27.5,4
+TKT-00767,2025-02-19 14:34:00,2025-02-19 21:16:00,South,Hardware,Critical,Resolved,Agent 13,Student,6.7,3
+TKT-00768,2025-08-06 15:47:00,2025-08-07 01:05:00,East,Email,High,Resolved,Agent 10,Contractor,9.3,2
+TKT-00769,2025-04-24 13:28:00,,North,Email,High,Open,Agent 05,Employee,,
+TKT-00770,2025-02-11 23:38:00,2025-02-12 10:56:00,South,Software,Medium,Resolved,Agent 12,Student,11.3,4
+TKT-00771,2025-08-28 23:50:00,2025-08-29 04:02:00,South,Access,Medium,Resolved,Agent 17,Employee,4.2,1
+TKT-00772,2025-07-16 16:31:00,2025-07-17 09:01:00,South,Access,Medium,Resolved,Agent 11,Student,16.5,2
+TKT-00773,2025-08-22 19:32:00,2025-08-23 03:50:00,Central,Hardware,High,Resolved,Agent 01,Employee,8.3,2
+TKT-00774,2025-12-20 16:13:00,2025-12-21 03:31:00,South,Email,Medium,Closed,Agent 08,Employee,11.3,4
+TKT-00775,2025-07-15 11:59:00,,South,Other,Medium,In Progress,Agent 07,Contractor,,
+TKT-00776,2025-02-28 00:39:00,,West,Network,Medium,Open,Agent 07,Faculty,,
+TKT-00777,2025-09-01 16:21:00,,Central,Hardware,Medium,Pending,Agent 10,Faculty,,
+TKT-00778,2025-02-09 11:41:00,2025-02-10 08:17:00,North,Other,High,Closed,Agent 08,Employee,20.6,5
+TKT-00779,2025-05-11 19:30:00,2025-05-12 01:24:00,East,Hardware,Medium,Resolved,Agent 13,Faculty,5.9,5
+TKT-00780,2025-11-08 09:46:00,,Central,Email,High,In Progress,Agent 01,Employee,,
+TKT-00781,2025-08-17 12:07:00,,East,Hardware,Low,Open,Agent 15,Faculty,,
+TKT-00782,2025-12-13 11:58:00,,North,Email,Low,Open,Agent 17,Employee,,
+TKT-00783,2025-11-14 18:09:00,2025-11-15 09:45:00,East,Hardware,Critical,Resolved,Agent 08,Student,15.6,1
+TKT-00784,2025-11-30 23:22:00,2025-12-01 12:34:00,Central,Email,Medium,Resolved,Agent 16,Employee,13.2,4
+TKT-00785,2025-10-12 19:59:00,2025-10-13 04:05:00,East,Network,Medium,Resolved,Agent 02,Faculty,8.1,3
+TKT-00786,2025-02-24 13:03:00,2025-02-24 21:39:00,Central,Software,Low,Resolved,Agent 05,Contractor,8.6,1
+TKT-00787,2025-11-20 17:38:00,2025-11-22 15:44:00,Central,Software,Low,Resolved,Agent 07,Contractor,46.1,2
+TKT-00788,2025-01-09 06:35:00,2025-01-09 20:41:00,North,Email,Low,Resolved,Agent 03,Faculty,14.1,4
+TKT-00789,2025-08-17 15:21:00,2025-08-18 06:15:00,North,Hardware,High,Resolved,Agent 01,Contractor,14.9,1
+TKT-00790,2025-09-08 19:31:00,,East,Software,Medium,In Progress,Agent 14,Employee,,
+TKT-00791,2025-01-19 02:03:00,2025-01-19 05:15:00,West,Network,Critical,Resolved,Agent 01,Faculty,3.2,2
+TKT-00792,2025-02-20 12:33:00,,West,Software,High,Open,Agent 09,Contractor,,
+TKT-00793,2025-12-19 05:58:00,2025-12-19 15:04:00,West,Hardware,Medium,Closed,Agent 02,Employee,9.1,5
+TKT-00794,2025-07-23 09:04:00,,West,Software,Low,Open,Agent 10,Employee,,
+TKT-00795,2025-03-25 01:30:00,2025-03-26 02:48:00,South,Access,Medium,Resolved,Agent 20,Employee,25.3,5
+TKT-00796,2025-07-15 00:06:00,,South,Software,High,In Progress,Agent 06,Student,,
+TKT-00797,2025-05-01 20:14:00,2025-05-01 22:38:00,North,Other,Low,Resolved,Agent 09,Contractor,2.4,1
+TKT-00798,2025-06-19 15:15:00,2025-06-20 06:09:00,West,Access,High,Resolved,Agent 16,Contractor,14.9,2
+TKT-00799,2025-09-21 04:21:00,2025-09-21 20:45:00,East,Software,Medium,Resolved,Agent 10,Student,16.4,5
+TKT-00800,2025-02-25 16:00:00,,East,Software,Medium,Open,Agent 17,Faculty,,
+TKT-00801,2025-08-22 14:44:00,,East,Software,High,Pending,Agent 08,Student,,
+TKT-00802,2025-07-25 09:47:00,,East,Software,Critical,In Progress,Agent 12,Student,,
+TKT-00803,2025-12-21 08:59:00,,East,Hardware,Medium,Open,Agent 13,Faculty,,
+TKT-00804,2025-09-08 04:05:00,2025-09-08 06:53:00,West,Access,Medium,Closed,Agent 05,Employee,2.8,5
+TKT-00805,2025-03-13 12:29:00,,West,Hardware,Medium,In Progress,Agent 03,Contractor,,
+TKT-00806,2025-06-17 23:59:00,2025-06-18 06:17:00,East,Network,Medium,Closed,Agent 04,Student,6.3,2
+TKT-00807,2025-01-29 06:55:00,,North,Email,Low,In Progress,Agent 07,Student,,
+TKT-00808,2025-08-19 14:54:00,,South,Hardware,Medium,In Progress,Agent 08,Employee,,
+TKT-00809,2025-07-17 10:24:00,2025-07-17 20:42:00,East,Software,Medium,Resolved,Agent 18,Student,10.3,1
+TKT-00810,2025-04-24 05:27:00,2025-04-24 09:09:00,Central,Network,High,Closed,Agent 17,Employee,3.7,1
+TKT-00811,2025-08-16 10:49:00,2025-08-16 13:49:00,West,Email,Medium,Closed,Agent 04,Contractor,3.0,1
+TKT-00812,2025-03-02 12:05:00,2025-03-02 16:11:00,South,Other,Critical,Closed,Agent 08,Student,4.1,3
+TKT-00813,2025-04-25 08:17:00,2025-04-26 06:59:00,Central,Email,High,Resolved,Agent 02,Contractor,22.7,3
+TKT-00814,2025-02-20 15:03:00,,North,Access,Medium,Open,Agent 02,Employee,,
+TKT-00815,2025-10-20 11:02:00,2025-10-20 18:56:00,West,Hardware,Medium,Resolved,Agent 12,Student,7.9,4
+TKT-00816,2025-08-30 05:39:00,,West,Access,Low,In Progress,Agent 14,Student,,
+TKT-00817,2025-10-04 09:27:00,2025-10-04 13:21:00,North,Email,Medium,Closed,Agent 08,Contractor,3.9,3
+TKT-00818,2025-09-20 21:55:00,2025-09-21 01:37:00,North,Email,Critical,Resolved,Agent 16,Contractor,3.7,2
+TKT-00819,2025-06-08 23:49:00,2025-06-09 04:49:00,South,Network,Medium,Resolved,Agent 02,Faculty,5.0,3
+TKT-00820,2025-11-06 01:20:00,,North,Access,Low,Open,Agent 20,Contractor,,
+TKT-00821,2025-02-25 03:41:00,,Central,Network,Medium,In Progress,Agent 10,Faculty,,
+TKT-00822,2025-08-08 23:13:00,2025-08-09 06:49:00,West,Software,High,Resolved,Agent 12,Faculty,7.6,3
+TKT-00823,2025-04-06 09:04:00,2025-04-06 14:34:00,South,Network,Critical,Closed,Agent 12,Student,5.5,3
+TKT-00824,2025-02-25 14:42:00,,South,Email,High,Open,Agent 10,Student,,
+TKT-00825,2025-04-14 21:38:00,2025-04-15 05:50:00,West,Other,High,Closed,Agent 14,Employee,8.2,4
+TKT-00826,2025-05-24 10:46:00,,South,Network,Medium,Pending,Agent 03,Faculty,,
+TKT-00827,2025-11-01 11:33:00,2025-11-01 13:33:00,South,Access,Medium,Resolved,Agent 13,Student,2.0,2
+TKT-00828,2025-03-17 09:33:00,2025-03-18 04:27:00,South,Access,High,Resolved,Agent 20,Faculty,18.9,2
+TKT-00829,2025-05-13 07:40:00,,Central,Software,Medium,In Progress,Agent 03,Contractor,,
+TKT-00830,2025-05-14 15:25:00,2025-05-15 00:55:00,West,Hardware,High,Resolved,Agent 08,Employee,9.5,3
+TKT-00831,2025-02-19 13:37:00,2025-02-19 21:43:00,North,Software,Low,Closed,Agent 16,Employee,8.1,3
+TKT-00832,2025-07-16 19:52:00,2025-07-17 17:34:00,North,Software,Low,Closed,Agent 13,Contractor,21.7,1
+TKT-00833,2025-03-18 10:38:00,,East,Software,Low,In Progress,Agent 09,Student,,
+TKT-00834,2025-12-12 12:32:00,2025-12-12 16:08:00,North,Hardware,Medium,Resolved,Agent 18,Faculty,3.6,3
+TKT-00835,2025-09-11 16:24:00,2025-09-12 05:36:00,West,Hardware,Low,Resolved,Agent 19,Employee,13.2,5
+TKT-00836,2025-05-31 14:26:00,2025-05-31 19:20:00,West,Hardware,Critical,Closed,Agent 08,Contractor,4.9,5
+TKT-00837,2025-03-31 13:44:00,,East,Email,High,Open,Agent 18,Employee,,
+TKT-00838,2025-01-07 03:14:00,,West,Network,High,In Progress,Agent 03,Student,,
+TKT-00839,2025-01-20 06:55:00,,East,Software,High,In Progress,Agent 15,Student,,
+TKT-00840,2025-02-06 17:48:00,,East,Access,Medium,In Progress,Agent 07,Faculty,,
+TKT-00841,2025-09-14 06:02:00,,East,Email,Medium,In Progress,Agent 13,Contractor,,
+TKT-00842,2025-10-13 20:47:00,2025-10-14 08:41:00,East,Network,Critical,Closed,Agent 19,Contractor,11.9,2
+TKT-00843,2025-06-04 11:14:00,2025-06-05 06:02:00,Central,Software,High,Resolved,Agent 18,Faculty,18.8,5
+TKT-00844,2025-11-28 06:00:00,2025-11-28 09:48:00,West,Hardware,Critical,Resolved,Agent 12,Employee,3.8,2
+TKT-00845,2025-11-06 02:00:00,2025-11-06 14:48:00,South,Network,Medium,Resolved,Agent 12,Student,12.8,3
+TKT-00846,2025-07-14 21:55:00,2025-07-15 00:13:00,West,Hardware,Critical,Resolved,Agent 16,Contractor,2.3,1
+TKT-00847,2025-02-24 18:10:00,2025-02-25 00:16:00,West,Access,Low,Resolved,Agent 15,Student,6.1,2
+TKT-00848,2025-01-24 23:14:00,2025-01-26 05:38:00,East,Hardware,Medium,Resolved,Agent 01,Faculty,30.4,2
+TKT-00849,2025-01-31 06:16:00,2025-01-31 21:16:00,East,Other,High,Resolved,Agent 09,Contractor,15.0,3
+TKT-00850,2025-01-13 12:55:00,,West,Email,Medium,Pending,Agent 15,Faculty,,
+TKT-00851,2025-09-01 06:04:00,,Central,Hardware,Medium,In Progress,Agent 19,Student,,
+TKT-00852,2025-04-18 20:21:00,2025-04-19 05:33:00,South,Email,Low,Resolved,Agent 14,Employee,9.2,3
+TKT-00853,2025-11-16 15:13:00,2025-11-17 07:13:00,East,Network,Medium,Resolved,Agent 19,Faculty,16.0,3
+TKT-00854,2025-10-06 12:37:00,2025-10-06 20:37:00,West,Email,High,Closed,Agent 08,Student,8.0,2
+TKT-00855,2025-08-17 04:26:00,,South,Access,Critical,Pending,Agent 17,Contractor,,
+TKT-00856,2025-08-08 14:44:00,2025-08-09 05:56:00,East,Hardware,Medium,Resolved,Agent 01,Student,15.2,3
+TKT-00857,2025-09-04 06:44:00,,West,Network,High,Pending,Agent 16,Student,,
+TKT-00858,2025-10-13 05:53:00,2025-10-14 07:47:00,South,Hardware,Medium,Resolved,Agent 08,Employee,25.9,5
+TKT-00859,2025-09-25 01:06:00,2025-09-25 23:00:00,South,Email,Medium,Resolved,Agent 01,Student,21.9,3
+TKT-00860,2025-03-02 02:10:00,,Central,Hardware,Medium,Open,Agent 19,Employee,,
+TKT-00861,2025-01-07 06:34:00,2025-01-07 17:16:00,Central,Software,Low,Resolved,Agent 20,Faculty,10.7,3
+TKT-00862,2025-08-01 08:12:00,2025-08-01 11:24:00,West,Access,High,Resolved,Agent 18,Student,3.2,2
+TKT-00863,2025-06-28 02:55:00,2025-06-28 07:01:00,West,Email,Medium,Resolved,Agent 15,Student,4.1,4
+TKT-00864,2025-08-18 02:05:00,,North,Hardware,Low,Open,Agent 07,Faculty,,
+TKT-00865,2025-08-30 13:59:00,2025-08-30 19:05:00,Central,Access,Medium,Closed,Agent 08,Faculty,5.1,4
+TKT-00866,2025-04-02 10:25:00,,South,Email,Low,Open,Agent 19,Student,,
+TKT-00867,2025-09-20 17:47:00,,Central,Network,Low,Open,Agent 01,Student,,
+TKT-00868,2025-03-31 07:38:00,2025-03-31 13:20:00,East,Network,High,Resolved,Agent 13,Employee,5.7,1
+TKT-00869,2025-06-16 14:39:00,,East,Email,Medium,Open,Agent 05,Student,,
+TKT-00870,2025-05-09 00:56:00,2025-05-09 15:50:00,East,Email,Medium,Resolved,Agent 10,Contractor,14.9,5
+TKT-00871,2025-05-15 10:01:00,,South,Software,Low,In Progress,Agent 12,Faculty,,
+TKT-00872,2025-11-30 05:17:00,2025-11-30 08:47:00,West,Other,Low,Resolved,Agent 09,Faculty,3.5,3
+TKT-00873,2025-08-10 10:09:00,2025-08-10 19:39:00,North,Hardware,High,Resolved,Agent 13,Faculty,9.5,4
+TKT-00874,2025-05-29 20:31:00,2025-05-30 02:13:00,West,Network,Medium,Resolved,Agent 07,Student,5.7,1
+TKT-00875,2025-05-23 07:02:00,2025-05-23 13:50:00,West,Software,High,Closed,Agent 17,Employee,6.8,4
+TKT-00876,2025-06-18 02:36:00,,Central,Hardware,Medium,In Progress,Agent 08,Student,,
+TKT-00877,2025-04-16 14:08:00,2025-04-16 15:50:00,South,Hardware,Low,Resolved,Agent 02,Faculty,1.7,4
+TKT-00878,2025-06-16 02:41:00,,East,Hardware,Medium,In Progress,Agent 19,Student,,
+TKT-00879,2025-06-09 20:04:00,2025-06-10 12:46:00,Central,Email,High,Resolved,Agent 05,Faculty,16.7,5
+TKT-00880,2025-12-17 16:39:00,2025-12-18 10:21:00,South,Access,High,Resolved,Agent 01,Student,17.7,1
+TKT-00881,2025-08-01 21:27:00,2025-08-02 03:15:00,Central,Other,Medium,Resolved,Agent 08,Faculty,5.8,4
+TKT-00882,2025-04-12 09:04:00,2025-04-12 18:34:00,South,Network,Low,Closed,Agent 13,Faculty,9.5,4
+TKT-00883,2025-10-04 05:50:00,,West,Software,Medium,In Progress,Agent 12,Employee,,
+TKT-00884,2025-08-19 04:33:00,2025-08-19 11:51:00,Central,Email,Low,Closed,Agent 04,Student,7.3,3
+TKT-00885,2025-11-05 09:01:00,,Central,Email,Medium,Pending,Agent 14,Student,,
+TKT-00886,2025-11-08 18:45:00,2025-11-09 04:39:00,North,Software,Medium,Resolved,Agent 16,Faculty,9.9,3
+TKT-00887,2025-03-11 02:07:00,,South,Other,High,Pending,Agent 10,Student,,
+TKT-00888,2025-01-13 18:34:00,,West,Network,Low,Open,Agent 13,Employee,,
+TKT-00889,2025-09-29 18:29:00,,South,Network,Medium,Pending,Agent 09,Contractor,,
+TKT-00890,2025-03-01 06:03:00,,West,Access,Critical,Open,Agent 15,Faculty,,
+TKT-00891,2025-12-28 02:43:00,2025-12-28 09:49:00,West,Software,Medium,Resolved,Agent 05,Student,7.1,5
+TKT-00892,2025-05-07 23:50:00,2025-05-08 01:38:00,South,Access,Medium,Resolved,Agent 04,Student,1.8,3
+TKT-00893,2025-03-20 05:06:00,2025-03-20 11:36:00,North,Software,High,Resolved,Agent 07,Student,6.5,3
+TKT-00894,2025-09-12 01:28:00,2025-09-12 04:22:00,West,Network,High,Closed,Agent 03,Employee,2.9,3
+TKT-00895,2025-07-02 22:01:00,2025-07-03 05:01:00,Central,Software,High,Resolved,Agent 02,Employee,7.0,5
+TKT-00896,2025-09-23 22:43:00,2025-09-24 08:07:00,Central,Software,Medium,Closed,Agent 10,Student,9.4,5
+TKT-00897,2025-01-24 18:12:00,,East,Hardware,Low,Pending,Agent 01,Contractor,,
+TKT-00898,2025-08-08 12:56:00,,Central,Software,Medium,In Progress,Agent 07,Employee,,
+TKT-00899,2025-06-24 15:49:00,,West,Access,High,Pending,Agent 08,Student,,
+TKT-00900,2025-09-30 05:36:00,,Central,Access,High,In Progress,Agent 18,Contractor,,
+TKT-00901,2025-05-08 01:39:00,,North,Software,Medium,In Progress,Agent 16,Faculty,,
+TKT-00902,2025-06-03 11:30:00,2025-06-03 18:18:00,East,Software,Low,Resolved,Agent 19,Faculty,6.8,2
+TKT-00903,2025-06-01 17:57:00,,East,Access,High,In Progress,Agent 01,Contractor,,
+TKT-00904,2025-11-18 13:38:00,2025-11-19 03:38:00,North,Software,High,Closed,Agent 20,Student,14.0,4
+TKT-00905,2025-10-10 20:43:00,,Central,Access,High,Open,Agent 12,Faculty,,
+TKT-00906,2025-12-19 09:07:00,2025-12-19 12:49:00,South,Access,High,Resolved,Agent 06,Employee,3.7,5
+TKT-00907,2025-04-17 08:20:00,2025-04-17 13:38:00,North,Network,Medium,Resolved,Agent 18,Employee,5.3,3
+TKT-00908,2025-08-07 19:34:00,2025-08-08 15:10:00,Central,Email,Medium,Resolved,Agent 20,Faculty,19.6,5
+TKT-00909,2025-11-14 04:45:00,,West,Access,Critical,Pending,Agent 12,Student,,
+TKT-00910,2025-05-22 18:59:00,2025-05-23 04:59:00,South,Network,Medium,Resolved,Agent 19,Employee,10.0,1
+TKT-00911,2025-04-05 18:54:00,,Central,Network,High,Open,Agent 15,Faculty,,
+TKT-00912,2025-05-23 21:51:00,,East,Access,High,Open,Agent 12,Employee,,
+TKT-00913,2025-07-12 00:53:00,2025-07-12 13:23:00,South,Network,High,Resolved,Agent 01,Contractor,12.5,5
+TKT-00914,2025-08-04 00:23:00,2025-08-04 04:29:00,West,Software,Critical,Resolved,Agent 01,Faculty,4.1,3
+TKT-00915,2025-12-27 12:58:00,2025-12-28 20:04:00,South,Software,Medium,Resolved,Agent 11,Faculty,31.1,4
+TKT-00916,2025-12-26 21:48:00,2025-12-27 11:24:00,North,Software,Medium,Resolved,Agent 04,Employee,13.6,5
+TKT-00917,2025-09-27 06:53:00,2025-09-27 22:11:00,East,Other,High,Resolved,Agent 02,Contractor,15.3,5
+TKT-00918,2025-02-26 09:19:00,,South,Network,Medium,Pending,Agent 07,Employee,,
+TKT-00919,2025-07-14 08:59:00,,East,Hardware,Medium,Open,Agent 18,Employee,,
+TKT-00920,2025-12-11 14:18:00,2025-12-11 18:18:00,East,Hardware,Low,Resolved,Agent 03,Contractor,4.0,5
+TKT-00921,2025-09-20 12:56:00,,West,Software,High,In Progress,Agent 05,Faculty,,
+TKT-00922,2025-04-21 09:31:00,2025-04-22 08:55:00,East,Email,Medium,Resolved,Agent 20,Contractor,23.4,5
+TKT-00923,2025-04-03 20:23:00,,West,Software,High,In Progress,Agent 04,Faculty,,
+TKT-00924,2025-03-19 06:06:00,2025-03-19 10:54:00,North,Software,Medium,Closed,Agent 19,Faculty,4.8,1
+TKT-00925,2025-04-07 14:28:00,2025-04-07 23:58:00,Central,Software,Medium,Resolved,Agent 07,Contractor,9.5,1
+TKT-00926,2025-10-19 06:21:00,2025-10-19 16:57:00,North,Access,Medium,Resolved,Agent 12,Faculty,10.6,4
+TKT-00927,2025-09-05 01:31:00,2025-09-05 02:43:00,East,Email,High,Resolved,Agent 14,Contractor,1.2,2
+TKT-00928,2025-08-23 00:17:00,,Central,Email,Medium,Pending,Agent 18,Student,,
+TKT-00929,2025-10-20 11:50:00,,Central,Software,Medium,In Progress,Agent 19,Employee,,
+TKT-00930,2025-12-26 10:01:00,2025-12-27 14:31:00,South,Access,Low,Resolved,Agent 13,Student,28.5,2
+TKT-00931,2025-09-18 05:45:00,,North,Hardware,High,In Progress,Agent 07,Student,,
+TKT-00932,2025-10-06 08:43:00,,North,Network,Medium,In Progress,Agent 20,Contractor,,
+TKT-00933,2025-07-31 21:48:00,,East,Access,High,Pending,Agent 04,Employee,,
+TKT-00934,2025-03-02 23:35:00,,North,Network,Medium,In Progress,Agent 19,Employee,,
+TKT-00935,2025-06-02 08:43:00,2025-06-03 00:25:00,North,Software,Medium,Resolved,Agent 11,Employee,15.7,4
+TKT-00936,2025-11-02 08:08:00,,North,Hardware,Critical,Pending,Agent 12,Student,,
+TKT-00937,2025-06-12 06:50:00,2025-06-12 14:20:00,East,Access,Medium,Resolved,Agent 13,Student,7.5,2
+TKT-00938,2025-03-01 13:39:00,2025-03-02 03:21:00,North,Network,Medium,Closed,Agent 10,Faculty,13.7,1
+TKT-00939,2025-05-28 21:15:00,2025-05-29 07:15:00,West,Access,Medium,Resolved,Agent 18,Faculty,10.0,5
+TKT-00940,2025-05-27 14:32:00,2025-05-27 21:32:00,East,Hardware,Low,Closed,Agent 11,Contractor,7.0,4
+TKT-00941,2025-07-17 19:52:00,2025-07-18 16:40:00,North,Access,High,Resolved,Agent 09,Employee,20.8,1
+TKT-00942,2025-07-11 19:08:00,2025-07-12 09:08:00,South,Access,Low,Resolved,Agent 07,Contractor,14.0,2
+TKT-00943,2025-02-04 05:46:00,,North,Software,Medium,In Progress,Agent 20,Student,,
+TKT-00944,2025-07-13 15:49:00,2025-07-14 18:13:00,East,Email,Medium,Resolved,Agent 01,Student,26.4,4
+TKT-00945,2025-12-27 03:52:00,2025-12-27 13:58:00,West,Software,High,Closed,Agent 11,Student,10.1,4
+TKT-00946,2025-09-02 12:36:00,,North,Network,High,In Progress,Agent 08,Employee,,
+TKT-00947,2025-10-03 21:29:00,2025-10-04 03:17:00,Central,Network,Low,Closed,Agent 07,Faculty,5.8,2
+TKT-00948,2025-11-30 16:21:00,2025-11-30 17:57:00,Central,Email,Critical,Resolved,Agent 05,Employee,1.6,2
+TKT-00949,2025-05-11 15:32:00,2025-05-11 23:56:00,West,Access,High,Resolved,Agent 03,Contractor,8.4,1
+TKT-00950,2025-11-30 08:47:00,2025-11-30 19:53:00,North,Hardware,Medium,Resolved,Agent 08,Contractor,11.1,1
+TKT-00951,2025-07-15 15:37:00,,Central,Access,Low,Open,Agent 08,Faculty,,
+TKT-00952,2025-03-18 10:45:00,2025-03-18 15:45:00,West,Email,Medium,Closed,Agent 17,Contractor,5.0,4
+TKT-00953,2025-02-16 04:23:00,2025-02-16 09:29:00,West,Software,Medium,Resolved,Agent 13,Contractor,5.1,5
+TKT-00954,2025-01-10 23:01:00,2025-01-11 07:19:00,East,Software,Low,Resolved,Agent 17,Faculty,8.3,3
+TKT-00955,2025-05-08 03:58:00,2025-05-08 14:40:00,East,Software,Medium,Resolved,Agent 05,Student,10.7,4
+TKT-00956,2025-07-25 09:55:00,2025-07-25 21:19:00,Central,Access,Medium,Resolved,Agent 10,Student,11.4,4
+TKT-00957,2025-11-17 05:03:00,2025-11-17 13:45:00,West,Software,Medium,Resolved,Agent 10,Employee,8.7,1
+TKT-00958,2025-08-16 03:34:00,2025-08-16 18:34:00,Central,Network,Medium,Resolved,Agent 01,Student,15.0,2
+TKT-00959,2025-08-28 13:28:00,,East,Email,High,Open,Agent 04,Employee,,
+TKT-00960,2025-02-03 22:10:00,,East,Email,Critical,Pending,Agent 06,Employee,,
+TKT-00961,2025-11-03 20:32:00,2025-11-04 13:44:00,North,Email,Medium,Resolved,Agent 02,Student,17.2,2
+TKT-00962,2025-07-18 08:36:00,2025-07-19 01:00:00,South,Other,Low,Resolved,Agent 16,Employee,16.4,3
+TKT-00963,2025-01-13 11:13:00,2025-01-13 13:25:00,South,Software,Low,Resolved,Agent 15,Student,2.2,2
+TKT-00964,2025-08-25 07:36:00,2025-08-25 22:12:00,Central,Access,Medium,Resolved,Agent 05,Faculty,14.6,5
+TKT-00965,2025-01-05 00:57:00,2025-01-05 20:39:00,Central,Network,Medium,Resolved,Agent 16,Employee,19.7,3
+TKT-00966,2025-08-16 15:22:00,2025-08-16 23:04:00,Central,Software,High,Resolved,Agent 11,Employee,7.7,1
+TKT-00967,2025-04-14 16:29:00,,East,Access,Low,Pending,Agent 04,Student,,
+TKT-00968,2025-08-07 23:55:00,,West,Email,High,In Progress,Agent 03,Contractor,,
+TKT-00969,2025-01-04 10:26:00,2025-01-04 20:44:00,East,Hardware,Medium,Resolved,Agent 19,Contractor,10.3,4
+TKT-00970,2025-09-25 03:43:00,2025-09-25 09:37:00,North,Access,High,Resolved,Agent 11,Employee,5.9,4
+TKT-00971,2025-04-25 06:25:00,2025-04-25 09:43:00,East,Network,Critical,Closed,Agent 15,Student,3.3,4
+TKT-00972,2025-07-18 11:10:00,,East,Hardware,High,Pending,Agent 08,Employee,,
+TKT-00973,2025-09-06 05:00:00,2025-09-07 00:36:00,North,Email,Medium,Resolved,Agent 17,Student,19.6,2
+TKT-00974,2025-05-22 10:31:00,2025-05-22 20:37:00,South,Network,Medium,Resolved,Agent 19,Employee,10.1,3
+TKT-00975,2025-03-03 18:22:00,2025-03-04 01:10:00,South,Email,Medium,Resolved,Agent 04,Contractor,6.8,3
+TKT-00976,2025-12-31 06:45:00,,Central,Hardware,High,In Progress,Agent 07,Faculty,,
+TKT-00977,2025-07-03 13:39:00,,East,Hardware,Medium,In Progress,Agent 04,Student,,
+TKT-00978,2025-06-11 23:31:00,,West,Access,Critical,Open,Agent 13,Employee,,
+TKT-00979,2025-08-02 03:36:00,,East,Network,Low,In Progress,Agent 15,Contractor,,
+TKT-00980,2025-07-07 01:52:00,2025-07-08 05:58:00,Central,Access,Medium,Resolved,Agent 02,Contractor,28.1,1
+TKT-00981,2025-04-17 04:07:00,2025-04-17 18:31:00,South,Email,High,Resolved,Agent 16,Employee,14.4,2
+TKT-00982,2025-05-23 16:02:00,2025-05-23 21:38:00,South,Software,Critical,Closed,Agent 17,Student,5.6,5
+TKT-00983,2025-08-26 09:12:00,2025-08-26 16:12:00,West,Other,Medium,Resolved,Agent 06,Employee,7.0,4
+TKT-00984,2025-01-03 07:53:00,2025-01-03 23:35:00,West,Access,Medium,Resolved,Agent 14,Faculty,15.7,2
+TKT-00985,2025-08-14 20:15:00,2025-08-14 23:03:00,Central,Email,Medium,Resolved,Agent 20,Contractor,2.8,5
+TKT-00986,2025-01-14 15:38:00,2025-01-14 21:50:00,North,Email,Critical,Closed,Agent 19,Employee,6.2,1
+TKT-00987,2025-12-04 23:32:00,2025-12-05 09:20:00,Central,Hardware,Low,Resolved,Agent 19,Contractor,9.8,3
+TKT-00988,2025-07-22 23:22:00,2025-07-23 00:10:00,South,Hardware,Critical,Closed,Agent 09,Employee,0.8,4
+TKT-00989,2025-12-12 21:39:00,2025-12-13 05:45:00,South,Access,Medium,Closed,Agent 09,Contractor,8.1,1
+TKT-00990,2025-12-26 16:46:00,,East,Hardware,Medium,Open,Agent 16,Employee,,
+TKT-00991,2025-09-28 02:40:00,,South,Software,Medium,Open,Agent 06,Faculty,,
+TKT-00992,2025-09-07 04:43:00,,East,Email,Medium,In Progress,Agent 03,Faculty,,
+TKT-00993,2025-02-20 23:25:00,,Central,Hardware,Critical,Open,Agent 01,Student,,
+TKT-00994,2025-11-02 11:30:00,2025-11-02 21:18:00,South,Access,High,Closed,Agent 03,Contractor,9.8,5
+TKT-00995,2025-07-21 13:29:00,2025-07-21 16:53:00,South,Hardware,Critical,Resolved,Agent 02,Student,3.4,3
+TKT-00996,2025-01-24 08:23:00,,Central,Software,High,Open,Agent 05,Student,,
+TKT-00997,2025-07-12 23:02:00,,Central,Software,High,In Progress,Agent 16,Employee,,
+TKT-00998,2025-02-21 10:33:00,2025-02-21 16:39:00,West,Software,Critical,Closed,Agent 19,Contractor,6.1,4
+TKT-00999,2025-06-22 08:25:00,2025-06-22 15:13:00,West,Network,Critical,Resolved,Agent 07,Student,6.8,1
+TKT-01000,2025-07-12 06:15:00,,South,Other,Critical,Pending,Agent 20,Faculty,,
+TKT-01001,2025-09-02 13:27:00,,West,Email,Low,Open,Agent 10,Student,,
+TKT-01002,2025-09-03 15:22:00,2025-09-03 20:40:00,East,Software,Low,Resolved,Agent 09,Student,5.3,3
+TKT-01003,2025-04-24 07:40:00,2025-04-24 18:34:00,Central,Hardware,Medium,Resolved,Agent 19,Faculty,10.9,1
+TKT-01004,2025-06-06 18:30:00,2025-06-07 07:42:00,South,Software,Medium,Resolved,Agent 14,Faculty,13.2,3
+TKT-01005,2025-04-06 05:12:00,,South,Hardware,Medium,Open,Agent 16,Contractor,,
+TKT-01006,2025-06-16 10:25:00,2025-06-18 17:19:00,North,Email,Low,Resolved,Agent 19,Employee,54.9,2
+TKT-01007,2025-04-08 22:36:00,2025-04-10 01:12:00,North,Hardware,High,Resolved,Agent 07,Faculty,26.6,2
+TKT-01008,2025-07-21 17:00:00,2025-07-22 08:30:00,East,Hardware,Medium,Closed,Agent 14,Contractor,15.5,2
+TKT-01009,2025-10-15 16:34:00,2025-10-15 21:28:00,East,Network,High,Resolved,Agent 17,Employee,4.9,5
+TKT-01010,2025-08-04 20:55:00,2025-08-04 21:19:00,East,Email,Low,Resolved,Agent 17,Student,0.4,4
+TKT-01011,2025-12-10 17:15:00,2025-12-11 02:51:00,Central,Software,High,Resolved,Agent 15,Contractor,9.6,4
+TKT-01012,2025-06-10 01:14:00,,North,Hardware,Critical,In Progress,Agent 18,Student,,
+TKT-01013,2025-06-13 04:25:00,,Central,Software,High,In Progress,Agent 05,Student,,
+TKT-01014,2025-06-01 12:54:00,,South,Software,Critical,In Progress,Agent 19,Contractor,,
+TKT-01015,2025-09-06 12:59:00,2025-09-07 05:17:00,South,Access,Medium,Resolved,Agent 04,Faculty,16.3,1
+TKT-01016,2025-03-30 21:52:00,2025-03-31 00:04:00,West,Software,Medium,Resolved,Agent 17,Employee,2.2,2
+TKT-01017,2025-10-01 16:31:00,2025-10-01 21:13:00,West,Software,Critical,Resolved,Agent 14,Faculty,4.7,4
+TKT-01018,2025-04-02 19:33:00,2025-04-02 21:03:00,South,Software,Medium,Closed,Agent 20,Faculty,1.5,3
+TKT-01019,2025-12-07 07:25:00,,South,Other,Medium,In Progress,Agent 09,Employee,,
+TKT-01020,2025-05-27 19:34:00,2025-05-28 17:16:00,North,Other,High,Resolved,Agent 09,Student,21.7,2
+TKT-01021,2025-04-06 06:43:00,,East,Access,Medium,Open,Agent 06,Faculty,,
+TKT-01022,2025-01-26 10:35:00,2025-01-26 15:35:00,Central,Hardware,Medium,Closed,Agent 06,Student,5.0,3
+TKT-01023,2025-09-07 20:11:00,,East,Network,Medium,In Progress,Agent 07,Employee,,
+TKT-01024,2025-04-17 05:44:00,2025-04-17 15:38:00,Central,Access,Medium,Resolved,Agent 02,Faculty,9.9,4
+TKT-01025,2025-06-19 07:01:00,,Central,Software,Medium,In Progress,Agent 01,Contractor,,
+TKT-01026,2025-01-16 23:15:00,2025-01-17 13:09:00,North,Hardware,Medium,Resolved,Agent 13,Faculty,13.9,5
+TKT-01027,2025-02-16 06:27:00,2025-02-17 00:51:00,North,Software,High,Resolved,Agent 08,Employee,18.4,2
+TKT-01028,2025-09-15 11:39:00,2025-09-15 17:21:00,West,Network,Critical,Resolved,Agent 03,Student,5.7,3
+TKT-01029,2025-03-08 01:45:00,2025-03-09 02:45:00,Central,Software,Medium,Closed,Agent 11,Contractor,25.0,2
+TKT-01030,2025-03-10 09:37:00,2025-03-10 20:37:00,Central,Email,Medium,Resolved,Agent 20,Student,11.0,5
+TKT-01031,2025-12-03 21:46:00,,Central,Email,Low,Pending,Agent 07,Student,,
+TKT-01032,2025-07-28 15:40:00,,South,Email,Medium,Open,Agent 02,Employee,,
+TKT-01033,2025-04-15 04:43:00,2025-04-15 19:13:00,East,Hardware,High,Resolved,Agent 16,Employee,14.5,2
+TKT-01034,2025-08-16 01:18:00,2025-08-16 06:48:00,North,Software,Medium,Resolved,Agent 13,Employee,5.5,4
+TKT-01035,2025-03-18 12:30:00,2025-03-18 20:18:00,East,Software,Critical,Resolved,Agent 20,Faculty,7.8,4
+TKT-01036,2025-08-13 06:53:00,,South,Hardware,High,In Progress,Agent 08,Student,,
+TKT-01037,2025-04-04 10:06:00,2025-04-04 16:24:00,South,Other,Low,Resolved,Agent 14,Employee,6.3,5
+TKT-01038,2025-09-05 12:34:00,2025-09-06 01:04:00,Central,Hardware,Low,Closed,Agent 15,Employee,12.5,2
+TKT-01039,2025-10-12 16:53:00,,South,Email,Critical,Open,Agent 09,Faculty,,
+TKT-01040,2025-05-26 03:53:00,,West,Other,Critical,In Progress,Agent 05,Contractor,,
+TKT-01041,2025-12-11 15:56:00,2025-12-12 16:26:00,Central,Access,High,Closed,Agent 19,Faculty,24.5,1
+TKT-01042,2025-02-13 08:20:00,,North,Network,Medium,Pending,Agent 20,Faculty,,
+TKT-01043,2025-01-15 21:57:00,,South,Hardware,High,In Progress,Agent 09,Faculty,,
+TKT-01044,2025-03-21 19:24:00,,Central,Network,Critical,In Progress,Agent 02,Faculty,,
+TKT-01045,2025-02-06 08:13:00,,North,Software,High,In Progress,Agent 06,Student,,
+TKT-01046,2025-07-30 15:39:00,2025-07-31 10:27:00,North,Software,Critical,Resolved,Agent 15,Student,18.8,5
+TKT-01047,2025-09-24 07:57:00,2025-09-24 16:09:00,North,Network,Medium,Resolved,Agent 12,Faculty,8.2,5
+TKT-01048,2025-10-11 10:02:00,2025-10-11 22:56:00,East,Hardware,High,Resolved,Agent 18,Student,12.9,3
+TKT-01049,2025-12-06 18:12:00,2025-12-07 00:18:00,East,Access,Critical,Closed,Agent 14,Contractor,6.1,5
+TKT-01050,2025-10-02 16:46:00,2025-10-02 19:58:00,Central,Network,Medium,Resolved,Agent 02,Faculty,3.2,1
+TKT-01051,2025-03-27 04:32:00,2025-03-27 07:56:00,North,Access,Critical,Resolved,Agent 03,Student,3.4,5
+TKT-01052,2025-01-11 10:11:00,,East,Software,Medium,Pending,Agent 02,Student,,
+TKT-01053,2025-10-02 00:48:00,2025-10-02 02:18:00,South,Other,Critical,Resolved,Agent 13,Faculty,1.5,4
+TKT-01054,2025-02-15 12:49:00,2025-02-15 15:43:00,South,Other,Low,Resolved,Agent 03,Employee,2.9,2
+TKT-01055,2025-11-15 23:26:00,2025-11-16 04:38:00,North,Email,Low,Closed,Agent 16,Employee,5.2,4
+TKT-01056,2025-03-07 10:44:00,2025-03-07 12:38:00,West,Access,High,Resolved,Agent 06,Student,1.9,4
+TKT-01057,2025-07-23 07:39:00,2025-07-24 04:03:00,South,Other,High,Resolved,Agent 16,Student,20.4,2
+TKT-01058,2025-05-25 08:43:00,,Central,Software,Medium,In Progress,Agent 04,Contractor,,
+TKT-01059,2025-12-11 00:21:00,2025-12-11 06:39:00,Central,Software,High,Closed,Agent 09,Employee,6.3,5
+TKT-01060,2025-03-11 19:48:00,2025-03-12 04:30:00,South,Software,Medium,Resolved,Agent 04,Student,8.7,2
+TKT-01061,2025-04-05 08:17:00,2025-04-05 20:29:00,Central,Software,Medium,Closed,Agent 06,Contractor,12.2,1
+TKT-01062,2025-08-07 12:13:00,2025-08-07 14:25:00,East,Network,High,Closed,Agent 13,Employee,2.2,4
+TKT-01063,2025-03-30 06:20:00,2025-03-30 16:38:00,South,Software,Medium,Resolved,Agent 05,Contractor,10.3,4
+TKT-01064,2025-07-21 23:53:00,,South,Software,Critical,In Progress,Agent 05,Faculty,,
+TKT-01065,2025-03-09 12:11:00,2025-03-10 00:47:00,North,Email,Medium,Closed,Agent 17,Student,12.6,5
+TKT-01066,2025-10-03 21:30:00,,Central,Hardware,Medium,Pending,Agent 08,Faculty,,
+TKT-01067,2025-05-31 11:37:00,,North,Email,High,Open,Agent 03,Faculty,,
+TKT-01068,2025-12-04 20:54:00,2025-12-05 03:42:00,East,Network,Medium,Resolved,Agent 09,Employee,6.8,5
+TKT-01069,2025-11-06 06:42:00,2025-11-06 08:30:00,East,Software,Medium,Resolved,Agent 06,Contractor,1.8,4
+TKT-01070,2025-06-06 03:58:00,2025-06-07 05:16:00,North,Access,Medium,Resolved,Agent 02,Employee,25.3,3
+TKT-01071,2025-10-16 19:56:00,,South,Email,Medium,Pending,Agent 05,Student,,
+TKT-01072,2025-05-31 03:48:00,2025-05-31 13:18:00,West,Hardware,Critical,Closed,Agent 13,Contractor,9.5,2
+TKT-01073,2025-08-10 21:53:00,2025-08-10 22:29:00,East,Hardware,Critical,Closed,Agent 14,Employee,0.6,5
+TKT-01074,2025-03-06 23:17:00,2025-03-07 16:59:00,South,Other,Low,Resolved,Agent 01,Employee,17.7,3
+TKT-01075,2025-05-25 03:08:00,,West,Access,High,In Progress,Agent 05,Faculty,,
+TKT-01076,2025-10-07 14:14:00,2025-10-08 02:32:00,North,Access,Medium,Resolved,Agent 02,Contractor,12.3,4
+TKT-01077,2025-08-01 23:36:00,2025-08-02 02:18:00,Central,Software,High,Resolved,Agent 07,Contractor,2.7,4
+TKT-01078,2025-09-23 21:16:00,,West,Software,Medium,In Progress,Agent 19,Contractor,,
+TKT-01079,2025-04-28 12:28:00,2025-04-29 03:22:00,East,Network,Medium,Closed,Agent 03,Student,14.9,5
+TKT-01080,2025-01-25 08:44:00,2025-01-25 14:32:00,South,Access,Critical,Resolved,Agent 16,Student,5.8,5
+TKT-01081,2025-09-03 01:16:00,,North,Hardware,Medium,In Progress,Agent 08,Contractor,,
+TKT-01082,2025-03-21 13:27:00,,East,Access,Low,In Progress,Agent 14,Faculty,,
+TKT-01083,2025-05-16 02:58:00,2025-05-16 19:04:00,North,Email,Medium,Resolved,Agent 07,Student,16.1,5
+TKT-01084,2025-02-04 20:44:00,2025-02-05 03:02:00,South,Software,Low,Closed,Agent 10,Contractor,6.3,4
+TKT-01085,2025-03-20 20:41:00,2025-03-21 04:59:00,South,Network,High,Resolved,Agent 04,Faculty,8.3,3
+TKT-01086,2025-03-04 05:17:00,2025-03-05 06:47:00,West,Email,Low,Resolved,Agent 05,Faculty,25.5,2
+TKT-01087,2025-09-03 22:21:00,2025-09-04 11:39:00,West,Email,Medium,Closed,Agent 03,Faculty,13.3,5
+TKT-01088,2025-05-30 21:43:00,,Central,Software,Medium,In Progress,Agent 03,Faculty,,
+TKT-01089,2025-11-01 02:24:00,,Central,Hardware,Low,Open,Agent 10,Student,,
+TKT-01090,2025-06-06 08:22:00,,East,Other,Low,In Progress,Agent 11,Student,,
+TKT-01091,2025-04-24 02:19:00,2025-04-24 11:19:00,East,Network,Medium,Resolved,Agent 05,Faculty,9.0,1
+TKT-01092,2025-11-02 10:24:00,2025-11-02 23:30:00,South,Software,Medium,Closed,Agent 03,Student,13.1,2
+TKT-01093,2025-02-18 23:18:00,,East,Software,Medium,In Progress,Agent 03,Student,,
+TKT-01094,2025-05-14 10:04:00,2025-05-14 21:04:00,West,Hardware,Medium,Closed,Agent 18,Contractor,11.0,3
+TKT-01095,2025-07-03 14:10:00,,Central,Network,High,Pending,Agent 17,Student,,
+TKT-01096,2025-03-10 07:42:00,,North,Email,High,In Progress,Agent 11,Student,,
+TKT-01097,2025-08-21 15:17:00,,Central,Hardware,High,Pending,Agent 18,Employee,,
+TKT-01098,2025-05-02 01:05:00,2025-05-03 06:23:00,West,Software,High,Closed,Agent 20,Faculty,29.3,4
+TKT-01099,2025-07-24 05:33:00,2025-07-24 14:33:00,Central,Network,Low,Resolved,Agent 18,Contractor,9.0,4
+TKT-01100,2025-10-14 06:25:00,2025-10-14 08:19:00,West,Email,Critical,Resolved,Agent 16,Student,1.9,3
+TKT-01101,2025-12-03 20:46:00,2025-12-04 01:04:00,North,Network,High,Resolved,Agent 12,Employee,4.3,5
+TKT-01102,2025-02-25 06:58:00,,South,Software,Low,Pending,Agent 18,Faculty,,
+TKT-01103,2025-08-28 16:33:00,2025-08-29 04:15:00,South,Email,High,Closed,Agent 17,Employee,11.7,2
+TKT-01104,2025-01-18 12:41:00,,East,Software,Medium,Open,Agent 17,Student,,
+TKT-01105,2025-10-17 00:09:00,2025-10-17 07:45:00,South,Software,High,Resolved,Agent 03,Employee,7.6,5
+TKT-01106,2025-03-05 13:49:00,,East,Network,High,Open,Agent 19,Contractor,,
+TKT-01107,2025-01-24 07:47:00,,Central,Access,Medium,Pending,Agent 09,Employee,,
+TKT-01108,2025-11-20 21:36:00,,North,Network,Low,Open,Agent 12,Student,,
+TKT-01109,2025-01-03 22:01:00,2025-01-04 12:31:00,East,Email,Low,Closed,Agent 14,Faculty,14.5,2
+TKT-01110,2025-03-31 22:30:00,2025-04-01 01:30:00,Central,Software,Medium,Closed,Agent 01,Faculty,3.0,4
+TKT-01111,2025-12-05 05:09:00,2025-12-05 19:15:00,South,Network,Low,Closed,Agent 08,Student,14.1,1
+TKT-01112,2025-01-20 20:02:00,2025-01-21 04:14:00,Central,Access,High,Resolved,Agent 19,Employee,8.2,5
+TKT-01113,2025-12-07 00:44:00,,West,Software,Low,Pending,Agent 03,Employee,,
+TKT-01114,2025-04-04 01:10:00,,Central,Hardware,Medium,Pending,Agent 07,Faculty,,
+TKT-01115,2025-07-04 20:44:00,,South,Network,High,In Progress,Agent 13,Student,,
+TKT-01116,2025-08-26 06:47:00,2025-08-26 09:53:00,South,Access,High,Resolved,Agent 14,Contractor,3.1,5
+TKT-01117,2025-11-24 07:26:00,2025-11-24 12:20:00,South,Email,Medium,Resolved,Agent 19,Student,4.9,5
+TKT-01118,2025-09-11 04:47:00,,East,Network,Critical,Open,Agent 09,Student,,
+TKT-01119,2025-12-14 04:31:00,2025-12-14 22:37:00,North,Hardware,Medium,Closed,Agent 04,Student,18.1,3
+TKT-01120,2025-04-20 00:31:00,2025-04-20 05:31:00,Central,Software,Low,Resolved,Agent 01,Faculty,5.0,3
+TKT-01121,2025-01-16 09:52:00,,Central,Network,Low,In Progress,Agent 14,Contractor,,
+TKT-01122,2025-08-26 15:25:00,2025-08-26 18:55:00,South,Software,Medium,Resolved,Agent 06,Faculty,3.5,3
+TKT-01123,2025-12-19 05:02:00,2025-12-19 21:14:00,West,Software,Low,Resolved,Agent 18,Employee,16.2,4
+TKT-01124,2025-02-11 22:38:00,2025-02-12 13:56:00,Central,Network,High,Resolved,Agent 15,Employee,15.3,1
+TKT-01125,2025-08-23 16:41:00,,South,Hardware,Medium,Open,Agent 06,Student,,
+TKT-01126,2025-10-30 20:14:00,2025-11-01 00:44:00,East,Network,Low,Closed,Agent 13,Student,28.5,4
+TKT-01127,2025-05-24 00:32:00,,South,Hardware,Medium,Pending,Agent 02,Employee,,
+TKT-01128,2025-04-27 04:19:00,2025-04-27 16:07:00,East,Software,High,Resolved,Agent 10,Faculty,11.8,5
+TKT-01129,2025-11-12 23:24:00,2025-11-13 05:48:00,North,Software,Medium,Resolved,Agent 17,Student,6.4,2
+TKT-01130,2025-04-10 09:16:00,2025-04-10 12:46:00,East,Other,Critical,Resolved,Agent 14,Student,3.5,3
+TKT-01131,2025-03-30 21:05:00,2025-03-31 02:29:00,North,Software,Critical,Resolved,Agent 01,Contractor,5.4,2
+TKT-01132,2025-09-03 19:46:00,2025-09-05 05:22:00,West,Access,Low,Closed,Agent 16,Faculty,33.6,1
+TKT-01133,2025-05-28 18:46:00,2025-05-29 17:10:00,South,Hardware,High,Closed,Agent 14,Employee,22.4,1
+TKT-01134,2025-10-17 13:29:00,2025-10-17 20:29:00,South,Hardware,Medium,Resolved,Agent 03,Student,7.0,2
+TKT-01135,2025-09-13 08:20:00,2025-09-13 13:32:00,East,Software,Low,Resolved,Agent 13,Faculty,5.2,3
+TKT-01136,2025-02-17 09:47:00,2025-02-17 17:05:00,South,Access,Low,Resolved,Agent 04,Contractor,7.3,1
+TKT-01137,2025-06-18 19:17:00,2025-06-19 08:17:00,East,Access,High,Closed,Agent 14,Student,13.0,1
+TKT-01138,2025-02-15 22:21:00,2025-02-16 06:45:00,West,Software,Medium,Resolved,Agent 10,Contractor,8.4,3
+TKT-01139,2025-10-02 08:02:00,,West,Access,Low,In Progress,Agent 14,Employee,,
+TKT-01140,2025-09-24 17:51:00,,East,Software,High,Open,Agent 01,Contractor,,
+TKT-01141,2025-10-17 13:31:00,,West,Software,High,Open,Agent 07,Employee,,
+TKT-01142,2025-11-17 05:12:00,2025-11-18 04:36:00,South,Hardware,Medium,Resolved,Agent 17,Student,23.4,1
+TKT-01143,2025-08-31 20:23:00,,North,Software,High,Pending,Agent 12,Faculty,,
+TKT-01144,2025-01-29 22:06:00,,North,Other,High,In Progress,Agent 14,Employee,,
+TKT-01145,2025-03-07 12:26:00,2025-03-08 01:32:00,South,Email,High,Resolved,Agent 12,Employee,13.1,2
+TKT-01146,2025-06-24 17:08:00,2025-06-24 20:26:00,South,Network,High,Resolved,Agent 05,Contractor,3.3,1
+TKT-01147,2025-05-01 13:44:00,2025-05-02 00:02:00,East,Network,Medium,Resolved,Agent 13,Employee,10.3,1
+TKT-01148,2025-12-14 06:44:00,2025-12-14 19:44:00,North,Software,High,Closed,Agent 06,Contractor,13.0,5
+TKT-01149,2025-11-18 23:49:00,,East,Other,Medium,Pending,Agent 19,Student,,
+TKT-01150,2025-04-25 12:51:00,,North,Email,High,Open,Agent 08,Employee,,
+TKT-01151,2025-05-27 18:38:00,,North,Access,High,Open,Agent 15,Faculty,,
+TKT-01152,2025-12-16 12:10:00,2025-12-16 15:34:00,East,Other,Low,Closed,Agent 02,Student,3.4,1
+TKT-01153,2025-07-26 15:16:00,2025-07-27 02:46:00,West,Hardware,High,Resolved,Agent 18,Faculty,11.5,2
+TKT-01154,2025-10-12 00:35:00,,North,Email,Medium,In Progress,Agent 20,Student,,
+TKT-01155,2025-05-23 04:08:00,2025-05-23 13:08:00,West,Hardware,Medium,Closed,Agent 04,Contractor,9.0,2
+TKT-01156,2025-04-28 04:33:00,2025-04-28 19:39:00,South,Software,High,Closed,Agent 08,Employee,15.1,5
+TKT-01157,2025-05-29 11:24:00,,South,Access,Medium,Open,Agent 01,Employee,,
+TKT-01158,2025-10-10 09:01:00,,West,Software,High,In Progress,Agent 04,Student,,
+TKT-01159,2025-06-29 03:43:00,2025-06-29 19:01:00,North,Other,High,Resolved,Agent 10,Student,15.3,3
+TKT-01160,2025-10-30 18:31:00,,North,Email,High,In Progress,Agent 05,Employee,,
+TKT-01161,2025-03-14 09:31:00,2025-03-14 13:49:00,North,Software,Medium,Resolved,Agent 09,Contractor,4.3,1
+TKT-01162,2025-10-14 16:20:00,2025-10-14 19:08:00,North,Other,Medium,Resolved,Agent 17,Contractor,2.8,2
+TKT-01163,2025-04-08 12:16:00,2025-04-09 02:46:00,West,Software,Medium,Resolved,Agent 04,Contractor,14.5,5
+TKT-01164,2025-09-30 11:24:00,2025-09-30 17:24:00,West,Access,Low,Resolved,Agent 09,Faculty,6.0,5
+TKT-01165,2025-10-29 09:42:00,2025-10-30 04:12:00,South,Network,Medium,Resolved,Agent 10,Contractor,18.5,5
+TKT-01166,2025-03-21 20:01:00,2025-03-22 02:31:00,North,Network,Critical,Resolved,Agent 03,Contractor,6.5,4
+TKT-01167,2025-07-01 16:56:00,2025-07-02 06:08:00,North,Access,Medium,Resolved,Agent 10,Student,13.2,1
+TKT-01168,2025-12-20 16:28:00,2025-12-20 17:22:00,East,Software,High,Closed,Agent 01,Contractor,0.9,2
+TKT-01169,2025-04-10 16:28:00,2025-04-11 14:04:00,East,Software,Low,Closed,Agent 16,Faculty,21.6,3
+TKT-01170,2025-11-13 20:23:00,2025-11-14 09:41:00,West,Email,Low,Resolved,Agent 02,Faculty,13.3,4
+TKT-01171,2025-04-17 15:46:00,,East,Network,High,Open,Agent 10,Faculty,,
+TKT-01172,2025-12-23 17:30:00,2025-12-24 02:48:00,South,Other,Low,Resolved,Agent 17,Employee,9.3,4
+TKT-01173,2025-05-14 00:25:00,2025-05-14 07:49:00,North,Other,High,Resolved,Agent 20,Employee,7.4,2
+TKT-01174,2025-01-14 11:29:00,2025-01-15 08:23:00,North,Hardware,High,Resolved,Agent 14,Employee,20.9,4
+TKT-01175,2025-06-13 20:41:00,,North,Email,Medium,Pending,Agent 17,Employee,,
+TKT-01176,2025-08-26 02:23:00,2025-08-26 15:29:00,South,Access,High,Resolved,Agent 20,Contractor,13.1,4
+TKT-01177,2025-03-15 12:12:00,2025-03-16 04:30:00,West,Email,Low,Resolved,Agent 10,Student,16.3,1
+TKT-01178,2025-11-20 07:27:00,2025-11-20 23:03:00,Central,Software,High,Closed,Agent 08,Employee,15.6,1
+TKT-01179,2025-09-16 08:42:00,2025-09-16 15:42:00,West,Software,Low,Resolved,Agent 14,Student,7.0,3
+TKT-01180,2025-02-02 09:34:00,,South,Email,High,Open,Agent 19,Faculty,,
+TKT-01181,2025-08-21 04:59:00,,East,Hardware,High,Open,Agent 19,Student,,
+TKT-01182,2025-06-24 04:47:00,2025-06-24 11:41:00,South,Software,Medium,Resolved,Agent 12,Faculty,6.9,2
+TKT-01183,2025-01-26 07:40:00,2025-01-27 07:34:00,West,Access,High,Resolved,Agent 15,Employee,23.9,5
+TKT-01184,2025-05-03 19:28:00,2025-05-03 23:28:00,Central,Software,Low,Resolved,Agent 01,Faculty,4.0,5
+TKT-01185,2025-01-10 12:44:00,2025-01-10 16:44:00,East,Access,Medium,Resolved,Agent 17,Faculty,4.0,5
+TKT-01186,2025-06-18 02:23:00,2025-06-18 11:11:00,Central,Network,Critical,Resolved,Agent 11,Faculty,8.8,4
+TKT-01187,2025-12-10 17:20:00,2025-12-10 22:02:00,South,Network,High,Resolved,Agent 15,Student,4.7,4
+TKT-01188,2025-06-23 01:26:00,2025-06-23 07:56:00,Central,Email,Low,Closed,Agent 13,Employee,6.5,5
+TKT-01189,2025-10-15 20:59:00,2025-10-16 04:59:00,South,Email,Critical,Resolved,Agent 05,Faculty,8.0,1
+TKT-01190,2025-02-04 01:44:00,2025-02-04 17:26:00,East,Software,Medium,Resolved,Agent 14,Contractor,15.7,2
+TKT-01191,2025-12-10 03:36:00,,East,Other,Medium,In Progress,Agent 11,Employee,,
+TKT-01192,2025-12-26 17:27:00,2025-12-26 20:51:00,South,Network,Medium,Resolved,Agent 14,Faculty,3.4,1
+TKT-01193,2025-12-21 17:28:00,2025-12-22 00:28:00,South,Email,Medium,Resolved,Agent 05,Contractor,7.0,5
+TKT-01194,2025-01-04 16:59:00,2025-01-04 18:05:00,East,Network,Medium,Closed,Agent 06,Employee,1.1,2
+TKT-01195,2025-09-05 09:01:00,,North,Hardware,High,Pending,Agent 10,Employee,,
+TKT-01196,2025-06-30 13:46:00,2025-06-30 16:40:00,West,Hardware,Medium,Resolved,Agent 09,Employee,2.9,5
+TKT-01197,2025-06-25 17:46:00,2025-06-25 23:46:00,West,Access,High,Resolved,Agent 13,Student,6.0,4
+TKT-01198,2025-06-27 05:08:00,2025-06-27 09:14:00,West,Network,Medium,Resolved,Agent 10,Faculty,4.1,3
+TKT-01199,2025-04-23 08:01:00,2025-04-23 10:01:00,North,Email,Medium,Resolved,Agent 01,Contractor,2.0,4
+TKT-01200,2025-05-19 16:08:00,,Central,Hardware,Low,In Progress,Agent 20,Contractor,,
+TKT-00005,2025-12-20 09:19:00,2025-12-20 14:07:00,East,Software,Medium,Resolved,Agent 03,Faculty,4.8,4
+TKT-00026,2025-02-04 17:44:00,2025-02-05 09:26:00,North,Software,Critical,Resolved,Agent 03,Faculty,15.7,1
+TKT-00081,2025-12-26 03:17:00,2025-12-26 06:17:00,North,Access,High,Resolved,Agent 03,Contractor,3.0,3
